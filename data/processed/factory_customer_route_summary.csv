@@ -1,0 +1,1279 @@
+Factory,Country/Region,State/Province,City,Total_Records,Unique_Orders,Unique_Customers,Total_Sales,Total_Gross_Profit
+Lot's O' Nuts,United States,New York,New York City,533,442,332,7184.18,4965.68
+Lot's O' Nuts,United States,California,Los Angeles,405,340,264,5473.75,3778.85
+Wicked Choccy's,United States,California,Los Angeles,322,269,229,4439.5,2891.2599999999998
+Wicked Choccy's,United States,New York,New York City,342,281,241,4344.5,2829.66
+Lot's O' Nuts,United States,Pennsylvania,Philadelphia,301,247,190,3948.79,2726.29
+Lot's O' Nuts,United States,California,San Francisco,284,242,183,3764.61,2603.11
+Lot's O' Nuts,United States,Washington,Seattle,233,195,147,3036.4,2101.6
+Wicked Choccy's,United States,California,San Francisco,211,173,151,2938.25,1914.51
+Lot's O' Nuts,United States,Texas,Houston,215,184,134,2881.41,1989.01
+Wicked Choccy's,United States,Pennsylvania,Philadelphia,208,175,157,2585.0,1684.0
+Wicked Choccy's,United States,Washington,Seattle,180,153,128,2455.5,1599.94
+Lot's O' Nuts,United States,Illinois,Chicago,165,145,120,2088.67,1445.57
+Wicked Choccy's,United States,Texas,Houston,149,126,112,2052.75,1336.57
+Wicked Choccy's,United States,Illinois,Chicago,137,119,104,1760.75,1147.01
+Lot's O' Nuts,United States,California,San Diego,93,82,62,1285.63,888.63
+Lot's O' Nuts,United States,Texas,Dallas,82,68,58,1060.51,731.81
+Wicked Choccy's,United States,California,San Diego,74,64,56,1038.0,675.84
+Lot's O' Nuts,United States,Michigan,Detroit,66,52,41,1017.97,700.27
+Lot's O' Nuts,United States,Ohio,Columbus,68,56,42,974.5500000000001,673.15
+Wicked Choccy's,United States,Texas,Dallas,72,58,50,869.5,566.06
+Secret Factory,United States,New York,New York City,19,18,18,782.5,392.5
+Secret Factory,United States,Pennsylvania,Philadelphia,18,18,18,760.0,381.6
+Wicked Choccy's,United States,Ohio,Columbus,48,38,32,627.0,408.76
+Wicked Choccy's,United States,Arizona,Phoenix,38,33,24,520.25,338.87
+Lot's O' Nuts,United States,Texas,San Antonio,35,26,19,506.36,349.96
+Wicked Choccy's,United States,Michigan,Detroit,48,37,32,506.25,329.35
+Lot's O' Nuts,United States,North Carolina,Charlotte,29,22,17,476.38,325.68
+Lot's O' Nuts,United States,Florida,Miami,33,26,20,466.98,322.78
+Wicked Choccy's,Canada,Ontario,Toronto,30,17,6,466.25,303.35
+Secret Factory,United States,Texas,Houston,8,8,8,427.5,214.3
+Lot's O' Nuts,United States,Maryland,Baltimore,26,16,11,418.86,291.86
+Wicked Choccy's,United States,Florida,Jacksonville,32,25,22,417.25,271.63
+Secret Factory,United States,California,Los Angeles,15,15,15,411.25,206.25
+Lot's O' Nuts,United States,Florida,Jacksonville,40,35,28,409.6,282.9
+Lot's O' Nuts,United States,Georgia,Columbus,33,31,23,403.8,282.1
+Secret Factory,United States,Illinois,Chicago,10,10,9,402.5,201.7
+Lot's O' Nuts,United States,Oregon,Springfield,26,18,13,402.18,276.08
+Wicked Choccy's,United States,North Carolina,Charlotte,23,20,16,394.0,256.92
+Wicked Choccy's,United States,Georgia,Columbus,28,23,19,379.0,246.72
+Lot's O' Nuts,United States,Delaware,Newark,26,24,21,366.95,254.45
+Wicked Choccy's,United States,Texas,San Antonio,24,20,18,366.75,238.89
+Wicked Choccy's,United States,Delaware,Newark,30,22,18,364.5,237.06
+Wicked Choccy's,United States,Wisconsin,Milwaukee,18,17,16,359.5,233.85999999999999
+Lot's O' Nuts,United States,Virginia,Springfield,22,20,17,358.76,247.36
+Lot's O' Nuts,United States,Colorado,Denver,26,21,14,353.87,243.67000000000002
+Lot's O' Nuts,United States,Georgia,Atlanta,24,19,12,348.73,243.63
+Lot's O' Nuts,Canada,Ontario,Toronto,28,24,7,348.32,239.22
+Secret Factory,United States,Washington,Seattle,10,10,10,347.5,173.9
+Lot's O' Nuts,United States,Kentucky,Henderson,24,19,12,346.56,238.66
+Lot's O' Nuts,United States,Ohio,Newark,23,18,12,341.53000000000003,237.73
+Lot's O' Nuts,United States,Mississippi,Jackson,22,18,14,335.87,232.87
+Lot's O' Nuts,United States,Colorado,Aurora,21,17,13,326.39,223.39000000000001
+Lot's O' Nuts,United States,California,San Jose,24,22,15,326.14,228.34
+Lot's O' Nuts,United States,North Carolina,Jacksonville,25,21,17,321.03000000000003,222.93
+Wicked Choccy's,United States,North Carolina,Jacksonville,24,21,17,319.0,207.92
+Secret Factory,United States,Georgia,Columbus,6,5,5,315.0,157.8
+Lot's O' Nuts,United States,Missouri,Springfield,21,16,11,314.68,220.78
+Lot's O' Nuts,United States,New York,Long Beach,18,16,13,307.84,212.44
+Wicked Choccy's,United States,Florida,Miami,24,21,19,291.0,189.48
+Lot's O' Nuts,United States,California,Long Beach,22,17,11,286.24,196.64
+Lot's O' Nuts,United States,Texas,Austin,22,20,14,285.91,197.61
+Lot's O' Nuts,United States,Kentucky,Richmond,23,18,10,282.53000000000003,194.53
+Lot's O' Nuts,United States,California,Anaheim,19,12,7,281.1,195.6
+Wicked Choccy's,United States,Kentucky,Henderson,22,17,12,280.75,182.81
+Lot's O' Nuts,United States,Arizona,Mesa,15,13,11,276.32,190.02
+Lot's O' Nuts,United States,Wisconsin,Milwaukee,24,17,15,276.07,192.17000000000002
+Lot's O' Nuts,United States,Ohio,Springfield,20,16,13,275.88,191.28
+Lot's O' Nuts,United States,North Carolina,Fayetteville,18,13,9,274.56,190.16
+Lot's O' Nuts,United States,Ohio,Cleveland,22,21,17,267.69,184.49
+Lot's O' Nuts,United States,Arizona,Tucson,16,13,9,263.65000000000003,183.25
+Lot's O' Nuts,United States,Texas,Arlington,16,14,10,263.43,181.53
+Lot's O' Nuts,United States,Illinois,Aurora,19,14,12,262.11,181.81
+Secret Factory,United States,Arizona,Gilbert,2,2,2,260.0,130.0
+Lot's O' Nuts,United States,Indiana,Columbus,21,18,13,258.29,180.59
+Wicked Choccy's,United States,Virginia,Springfield,22,16,15,258.25,168.10999999999999
+Lot's O' Nuts,Canada,British Columbia,Vancouver,18,18,7,253.4,173.8
+Secret Factory,United States,California,San Francisco,7,7,7,251.25,125.85
+Lot's O' Nuts,United States,Arizona,Phoenix,24,22,18,248.81,173.31
+Lot's O' Nuts,United States,Kentucky,Louisville,16,14,10,246.09,169.29
+Secret Factory,United States,Ohio,Columbus,4,4,3,243.75,121.95
+Lot's O' Nuts,United States,Colorado,Colorado Springs,15,12,8,243.15,167.85
+Wicked Choccy's,United States,Maryland,Clinton,12,8,6,242.75,158.17
+Lot's O' Nuts,United States,Oklahoma,Tulsa,17,13,10,237.57,165.17
+Wicked Choccy's,United States,Maryland,Baltimore,17,14,14,237.5,154.9
+Lot's O' Nuts,United States,Indiana,Indianapolis,17,14,10,236.17000000000002,163.07
+Lot's O' Nuts,United States,Delaware,Wilmington,14,12,8,235.84,162.04
+Lot's O' Nuts,United States,California,Oakland,16,12,7,235.51000000000002,164.11
+Lot's O' Nuts,United States,Texas,Huntsville,16,11,6,234.74,163.94
+Wicked Choccy's,United States,South Carolina,Columbia,15,10,7,233.75,152.45
+Wicked Choccy's,United States,Virginia,Arlington,15,13,11,231.5,150.82
+Lot's O' Nuts,United States,Tennessee,Knoxville,18,15,9,228.86,156.66
+Lot's O' Nuts,United States,Florida,Tampa,20,14,10,228.64000000000001,156.74
+Lot's O' Nuts,Canada,Quebec,Montreal,20,16,11,228.53,155.83
+Lot's O' Nuts,United States,New York,Rochester,19,18,17,226.99,158.19
+Lot's O' Nuts,United States,Michigan,Jackson,18,15,13,224.82,154.12
+Wicked Choccy's,United States,Tennessee,Nashville,16,12,11,224.5,146.06
+Wicked Choccy's,United States,Arizona,Tucson,15,12,9,223.75,145.85
+Lot's O' Nuts,United States,Tennessee,Memphis,17,11,9,223.61,155.21
+Lot's O' Nuts,United States,Texas,Fort Worth,17,15,10,221.32999999999998,152.73
+Lot's O' Nuts,United States,Ohio,Lancaster,19,16,14,221.22,152.32
+Lot's O' Nuts,United States,Oklahoma,Oklahoma City,16,13,10,221.0,153.2
+Secret Factory,United States,Wisconsin,La Crosse,1,1,1,220.0,110.0
+Secret Factory,United States,Arizona,Tempe,2,2,2,220.0,110.0
+Wicked Choccy's,United States,California,San Jose,17,14,12,220.0,143.2
+Wicked Choccy's,United States,Ohio,Toledo,14,12,10,219.0,142.51999999999998
+Lot's O' Nuts,United States,Virginia,Arlington,16,15,14,214.79,148.89000000000001
+Wicked Choccy's,United States,Kentucky,Louisville,16,11,10,214.75,140.13
+Lot's O' Nuts,United States,North Carolina,Raleigh,15,12,9,208.22,146.92000000000002
+Wicked Choccy's,United States,Virginia,Alexandria,10,6,5,208.0,135.44
+Lot's O' Nuts,United States,Massachusetts,Everett,15,11,7,207.37,143.07
+Lot's O' Nuts,United States,Nebraska,Omaha,18,15,11,206.49,143.69
+Wicked Choccy's,United States,Missouri,Springfield,17,15,12,206.0,134.07999999999998
+Lot's O' Nuts,United States,Massachusetts,Lawrence,17,14,12,204.10000000000002,139.7
+Wicked Choccy's,United States,Georgia,Atlanta,14,10,8,203.5,132.78
+Wicked Choccy's,United States,Minnesota,Lakeville,10,8,5,201.75,131.49
+Wicked Choccy's,United States,Ohio,Lancaster,12,10,9,200.25,130.27
+Secret Factory,United States,Nevada,Sparks,1,1,1,200.0,100.0
+Lot's O' Nuts,United States,Virginia,Richmond,15,12,8,199.73000000000002,138.63
+Lot's O' Nuts,United States,Florida,Tallahassee,11,10,7,199.62,138.32
+Wicked Choccy's,United States,Rhode Island,Providence,14,11,9,195.0,127.0
+Lot's O' Nuts,United States,Georgia,Roswell,15,12,9,192.97,134.07
+Lot's O' Nuts,United States,Florida,Fort Lauderdale,11,11,9,192.86,132.36
+Wicked Choccy's,United States,Texas,Huntsville,10,9,6,191.25,124.55
+Wicked Choccy's,United States,Texas,Arlington,11,7,6,191.25,124.75
+Secret Factory,United States,Wisconsin,Milwaukee,3,3,3,190.0,95.2
+Wicked Choccy's,United States,Delaware,Wilmington,13,9,7,189.0,123.11999999999999
+Lot's O' Nuts,United States,Indiana,Richmond,13,12,11,188.93,131.33
+Wicked Choccy's,United States,New York,Rochester,16,14,10,188.5,122.78
+Wicked Choccy's,United States,Illinois,Aurora,15,14,12,188.0,122.44
+Lot's O' Nuts,United States,California,Fresno,13,11,9,187.17000000000002,131.47
+Lot's O' Nuts,United States,Colorado,Louisville,12,9,5,186.43,128.43
+Wicked Choccy's,United States,Arkansas,Little Rock,12,7,6,182.5,118.89999999999999
+Wicked Choccy's,United States,Arizona,Mesa,13,9,8,181.75,118.49000000000001
+Wicked Choccy's,United States,New York,Long Beach,15,14,14,181.75,118.28999999999999
+Wicked Choccy's,United States,Virginia,Richmond,11,8,8,181.25,117.95
+Wicked Choccy's,United States,Ohio,Cleveland,18,15,13,180.75,117.61
+Secret Factory,Canada,Alberta,Calgary,2,2,1,180.0,90.0
+Secret Factory,United States,Ohio,Lakewood,1,1,1,180.0,90.0
+Wicked Choccy's,United States,Massachusetts,Lawrence,15,9,8,179.75,116.92999999999999
+Wicked Choccy's,United States,California,Fresno,13,10,7,178.75,116.25
+Wicked Choccy's,United States,Michigan,Jackson,15,13,10,176.5,114.82
+Lot's O' Nuts,United States,Maryland,Clinton,16,13,8,173.76,121.46
+Wicked Choccy's,United States,Ohio,Springfield,14,12,12,173.5,112.98
+Wicked Choccy's,United States,California,Pasadena,12,10,8,173.0,112.64
+Wicked Choccy's,United States,Oregon,Salem,12,9,6,171.5,111.82
+Lot's O' Nuts,United States,Nevada,Las Vegas,10,10,7,171.37,117.67
+Lot's O' Nuts,United States,Minnesota,Minneapolis,13,11,11,170.6,117.6
+Lot's O' Nuts,United States,Oregon,Portland,13,13,11,170.49,118.49
+Lot's O' Nuts,United States,Rhode Island,Providence,14,12,10,168.21,115.21000000000001
+Wicked Choccy's,United States,Colorado,Denver,12,7,6,167.5,108.89999999999999
+Lot's O' Nuts,United States,South Carolina,Columbia,13,10,8,167.44,116.04
+Lot's O' Nuts,United States,California,Pasadena,13,11,10,167.33,116.03
+Wicked Choccy's,United States,Oregon,Springfield,11,10,8,166.25,108.35
+Wicked Choccy's,United States,Texas,Austin,15,13,10,165.25,107.67
+Lot's O' Nuts,United States,Tennessee,Nashville,12,11,10,164.61,114.21000000000001
+Lot's O' Nuts,United States,Oregon,Salem,13,10,7,163.4,114.2
+Wicked Choccy's,United States,Indiana,Richmond,15,8,7,162.0,105.36
+Lot's O' Nuts,Canada,Newfoundland and Labrador,St. John's,6,5,3,162.0,112.5
+Wicked Choccy's,United States,Connecticut,Fairfield,9,9,8,161.5,105.02
+Secret Factory,United States,Arizona,Tucson,1,1,1,160.0,80.0
+Wicked Choccy's,United States,Oregon,Portland,11,11,11,159.5,104.06
+Wicked Choccy's,United States,New York,Oceanside,11,8,8,158.0,103.03999999999999
+Lot's O' Nuts,United States,Ohio,Toledo,14,12,8,156.31,108.41
+The Other Factory,United States,New York,New York City,13,12,12,155.75,27.75
+Lot's O' Nuts,United States,Maryland,Columbia,12,10,8,155.65,109.25
+Lot's O' Nuts,United States,Tennessee,Columbia,12,11,10,155.43,109.23
+Wicked Choccy's,United States,New Jersey,Lakewood,11,9,8,155.0,101.0
+Lot's O' Nuts,United States,Arizona,Glendale,16,14,13,152.93,106.53
+Wicked Choccy's,United States,Tennessee,Memphis,12,9,8,152.25,99.03
+Lot's O' Nuts,United States,Florida,Hialeah,12,11,9,150.65,102.45
+Lot's O' Nuts,United States,Georgia,Smyrna,11,6,4,149.88,102.78
+Lot's O' Nuts,United States,Pennsylvania,Chester,10,6,4,149.77,104.17
+Lot's O' Nuts,United States,Ohio,Akron,13,9,7,149.55,103.45
+Wicked Choccy's,United States,Ohio,Fairfield,8,8,7,149.5,97.66
+Lot's O' Nuts,United States,Ohio,Dublin,10,7,4,149.44,103.03999999999999
+Wicked Choccy's,United States,Colorado,Colorado Springs,10,6,4,149.0,97.12
+Wicked Choccy's,United States,Florida,Tampa,16,13,11,147.75,96.37
+Lot's O' Nuts,United States,California,Roseville,10,7,6,147.27,99.67
+Wicked Choccy's,United States,Maryland,Columbia,9,7,7,147.25,96.03
+Lot's O' Nuts,United States,California,Inglewood,11,9,4,146.61,101.21
+Wicked Choccy's,Canada,Quebec,Quebec City,12,5,3,146.25,94.95
+Wicked Choccy's,United States,California,Oakland,10,9,8,145.75,95.01
+Lot's O' Nuts,United States,Illinois,Decatur,13,12,7,145.62,101.12
+Wicked Choccy's,United States,Ohio,Newark,12,8,7,145.25,94.67
+Lot's O' Nuts,United States,Louisiana,Lafayette,13,12,10,145.07,101.07
+Wicked Choccy's,United States,Oklahoma,Tulsa,9,8,6,144.5,94.25999999999999
+Lot's O' Nuts,United States,Alabama,Decatur,10,8,6,143.23000000000002,98.13
+Lot's O' Nuts,United States,Georgia,Sandy Springs,12,8,4,142.24,99.24
+Wicked Choccy's,United States,Texas,Fort Worth,10,9,8,140.5,91.53999999999999
+Wicked Choccy's,United States,Colorado,Aurora,13,10,9,140.25,91.47
+Secret Factory,United States,Ohio,Toledo,2,1,1,140.0,70.0
+Secret Factory,United States,California,Thousand Oaks,1,1,1,140.0,70.0
+Secret Factory,United States,Alabama,Montgomery,2,2,2,140.0,70.0
+Secret Factory,United States,Oregon,Eugene,1,1,1,140.0,70.0
+Secret Factory,United States,Ohio,Springfield,1,1,1,140.0,70.0
+Lot's O' Nuts,United States,Florida,Lakeland,11,7,5,139.41,97.11
+Wicked Choccy's,United States,Nebraska,Omaha,9,7,6,138.5,90.38
+Wicked Choccy's,United States,Mississippi,Jackson,11,9,8,136.5,88.82
+Wicked Choccy's,United States,Virginia,Chesapeake,10,8,6,136.25,88.75
+Lot's O' Nuts,United States,New York,Oceanside,11,8,5,136.03,94.43
+Lot's O' Nuts,United States,California,Brentwood,9,7,5,132.87,90.77
+Lot's O' Nuts,Canada,Alberta,Calgary,10,8,2,132.32,92.42
+Lot's O' Nuts,United States,Oregon,Redmond,6,5,4,132.1,92.0
+Lot's O' Nuts,United States,Ohio,Troy,9,8,6,131.55,91.05
+Wicked Choccy's,United States,Indiana,Columbus,12,11,9,129.5,84.26
+Lot's O' Nuts,United States,Arkansas,Fayetteville,9,7,5,129.04999999999998,88.15
+Lot's O' Nuts,United States,New Jersey,Lakewood,11,10,9,128.72,88.72
+Lot's O' Nuts,United States,California,Westminster,13,6,4,128.39000000000001,88.79
+Lot's O' Nuts,United States,New York,Auburn,7,7,6,128.39000000000001,88.78999999999999
+Wicked Choccy's,United States,Illinois,Decatur,9,8,6,127.5,83.1
+Lot's O' Nuts,United States,District of Columbia,Washington,8,6,4,126.0,85.3
+Lot's O' Nuts,United States,Rhode Island,Cranston,12,7,3,125.12,85.92
+Lot's O' Nuts,United States,New York,Troy,9,9,5,124.79,86.59
+Lot's O' Nuts,United States,Arkansas,Little Rock,11,8,5,124.68,86.28
+Lot's O' Nuts,United States,Ohio,Fairfield,9,9,8,123.91,86.11
+Wicked Choccy's,Canada,Alberta,Calgary,6,6,2,123.5,80.17999999999999
+Wicked Choccy's,United States,Illinois,Rockford,6,5,4,122.75,79.97
+Lot's O' Nuts,United States,Ohio,Parma,9,6,4,121.41,82.61
+Lot's O' Nuts,United States,Ohio,Lakewood,9,9,8,120.86,83.46000000000001
+Lot's O' Nuts,United States,Nevada,North Las Vegas,8,8,5,120.64,83.84
+Wicked Choccy's,United States,Colorado,Louisville,11,9,9,120.25,78.27
+Wicked Choccy's,Canada,Manitoba,Winnipeg,10,6,2,120.25,78.27
+Secret Factory,United States,California,Danville,1,1,1,120.0,60.0
+Wicked Choccy's,United States,Colorado,Thornton,7,4,3,119.5,77.86
+Wicked Choccy's,United States,Minnesota,Rochester,11,8,7,119.0,77.52
+Lot's O' Nuts,United States,California,Redlands,8,5,3,118.8,80.1
+Wicked Choccy's,United States,Ohio,Lakewood,7,7,6,118.75,77.45
+Lot's O' Nuts,United States,Massachusetts,Lowell,9,6,4,118.03,80.43
+Lot's O' Nuts,United States,Tennessee,Chattanooga,7,6,5,117.92,80.82
+Lot's O' Nuts,United States,Michigan,Trenton,7,6,4,117.37,81.47
+Wicked Choccy's,United States,Kentucky,Richmond,10,8,8,117.0,76.36
+Lot's O' Nuts,United States,Virginia,Chesapeake,8,7,7,116.82,81.12
+Wicked Choccy's,United States,North Carolina,Fayetteville,8,7,6,115.0,75.0
+Wicked Choccy's,United States,Florida,Lakeland,10,5,4,114.5,74.66
+Lot's O' Nuts,United States,Pennsylvania,Lancaster,8,6,6,114.32000000000001,78.32000000000001
+Lot's O' Nuts,United States,Virginia,Virginia Beach,8,8,6,114.32,78.32
+Wicked Choccy's,United States,Florida,Saint Petersburg,8,5,3,114.0,74.32
+Lot's O' Nuts,United States,Connecticut,Fairfield,10,10,8,113.99000000000001,78.29
+Lot's O' Nuts,United States,Florida,Orlando,8,7,5,113.88,78.08
+Wicked Choccy's,United States,Arkansas,Jonesboro,7,6,5,113.75,74.05
+Wicked Choccy's,United States,Minnesota,Minneapolis,10,7,6,112.5,73.3
+Lot's O' Nuts,United States,Virginia,Salem,8,4,3,111.05000000000001,74.85
+Lot's O' Nuts,United States,Texas,El Paso,10,9,8,110.94,76.64
+Lot's O' Nuts,United States,California,Lakewood,6,6,4,110.94,75.74
+Lot's O' Nuts,United States,New York,Yonkers,8,7,4,110.61000000000001,76.21000000000001
+Wicked Choccy's,United States,New Jersey,Paterson,11,8,5,110.5,71.94
+Wicked Choccy's,United States,California,Long Beach,5,4,4,110.5,71.74
+Lot's O' Nuts,United States,California,Santa Ana,9,9,7,110.28,76.08
+Wicked Choccy's,United States,Mississippi,Hattiesburg,7,4,3,110.25,71.87
+Wicked Choccy's,Canada,Quebec,Montreal,12,11,9,108.5,70.58
+Wicked Choccy's,United States,Massachusetts,Franklin,9,7,5,108.5,70.58
+Lot's O' Nuts,United States,Wisconsin,Franklin,5,3,2,108.0,72.5
+Lot's O' Nuts,United States,New York,Buffalo,7,7,5,108.0,74.5
+Lot's O' Nuts,United States,California,Bakersfield,12,9,7,107.01,73.51
+Lot's O' Nuts,United States,Texas,Pasadena,8,7,5,106.79,74.19
+Lot's O' Nuts,United States,South Dakota,Sioux Falls,8,5,3,106.79,74.59
+Wicked Choccy's,United States,New Hampshire,Concord,5,4,4,106.5,69.22
+Wicked Choccy's,United States,New York,Hempstead,5,5,3,105.75,68.81
+Secret Factory,United States,Colorado,Denver,4,4,4,105.0,52.6
+Wicked Choccy's,United States,Arizona,Scottsdale,6,5,5,104.5,68.25999999999999
+Wicked Choccy's,United States,Virginia,Virginia Beach,8,8,7,104.0,67.72
+Wicked Choccy's,United States,Florida,Hialeah,5,5,4,103.75,67.65
+Lot's O' Nuts,United States,Vermont,Burlington,5,4,4,103.19,72.39
+Lot's O' Nuts,United States,Kentucky,Florence,8,6,4,102.97000000000001,71.17
+Lot's O' Nuts,United States,California,Salinas,5,5,3,102.86,72.16
+Wicked Choccy's,United States,Texas,El Paso,7,6,5,101.75,66.28999999999999
+Wicked Choccy's,United States,California,Anaheim,7,6,5,101.5,66.22
+Wicked Choccy's,United States,California,Redlands,8,5,4,101.5,66.22
+Wicked Choccy's,United States,California,Brentwood,7,5,4,100.25,65.27000000000001
+Lot's O' Nuts,United States,Texas,Mcallen,10,6,3,100.03,69.73
+Secret Factory,United States,California,Sunnyvale,1,1,1,100.0,50.0
+Secret Factory,United States,Rhode Island,Providence,1,1,1,100.0,50.0
+Secret Factory,Canada,Quebec,Montreal,2,2,1,100.0,50.0
+Secret Factory,United States,California,Anaheim,1,1,1,100.0,50.0
+Secret Factory,United States,California,Chico,1,1,1,100.0,50.0
+Secret Factory,United States,Utah,Provo,1,1,1,100.0,50.0
+Lot's O' Nuts,United States,New Jersey,Plainfield,9,6,6,99.92,69.12
+Wicked Choccy's,United States,Florida,Plantation,7,5,3,99.25,64.58999999999999
+Lot's O' Nuts,United States,Texas,Carrollton,9,7,6,99.04,69.84
+Wicked Choccy's,United States,New Mexico,Albuquerque,7,5,5,99.0,64.32
+Wicked Choccy's,United States,Florida,Tallahassee,5,4,4,98.75,64.25
+Lot's O' Nuts,United States,Massachusetts,Quincy,8,5,4,98.71000000000001,69.11
+Wicked Choccy's,United States,Ohio,Cincinnati,9,7,7,98.25,63.91
+Lot's O' Nuts,Canada,New Brunswick,Moncton,4,4,4,97.72,69.72
+The Other Factory,United States,Pennsylvania,Philadelphia,7,7,7,97.5,7.5
+Wicked Choccy's,United States,Indiana,Indianapolis,6,6,6,97.25,63.23
+Lot's O' Nuts,United States,Utah,Provo,7,4,3,97.2,65.8
+Lot's O' Nuts,United States,Arizona,Peoria,8,5,4,96.98,66.08
+Lot's O' Nuts,United States,New Jersey,Paterson,8,7,5,96.65,65.75
+Lot's O' Nuts,United States,North Carolina,Concord,3,3,3,96.64999999999999,66.15
+Wicked Choccy's,United States,Arizona,Peoria,7,6,4,96.25,62.75
+Wicked Choccy's,United States,Ohio,Medina,5,4,2,96.0,62.48
+Lot's O' Nuts,United States,Indiana,Lawrence,7,7,4,95.99000000000001,66.39
+Lot's O' Nuts,United States,Connecticut,Waterbury,8,7,4,95.66,66.86
+Lot's O' Nuts,United States,Indiana,Bloomington,6,5,4,95.66,67.36
+Wicked Choccy's,United States,Florida,Hollywood,7,7,5,95.5,62.14
+Wicked Choccy's,United States,Kentucky,Georgetown,5,4,3,94.5,61.66
+Wicked Choccy's,United States,Texas,Plano,8,6,5,94.0,61.12
+Wicked Choccy's,United States,Washington,Edmonds,9,5,4,93.5,60.78
+Lot's O' Nuts,United States,Arizona,Gilbert,7,5,3,92.83,63.230000000000004
+Lot's O' Nuts,United States,California,Costa Mesa,5,4,3,91.51,64.81
+Lot's O' Nuts,United States,Florida,Miramar,5,4,3,90.0,60.9
+Lot's O' Nuts,United States,New Jersey,Hackensack,5,2,1,90.0,61.7
+Lot's O' Nuts,United States,New Mexico,Albuquerque,5,5,4,89.89,61.19
+Lot's O' Nuts,United States,Texas,League City,6,4,2,89.78,62.18
+Wicked Choccy's,United States,Louisiana,Monroe,5,5,5,89.75,58.53
+Lot's O' Nuts,United States,Texas,Laredo,9,6,3,89.67,61.57
+Lot's O' Nuts,United States,Alabama,Mobile,6,6,3,89.34,61.24
+Wicked Choccy's,United States,Massachusetts,Everett,6,4,3,89.25,58.19
+Lot's O' Nuts,United States,Florida,Pembroke Pines,8,5,4,89.23,61.230000000000004
+Lot's O' Nuts,United States,Nebraska,Fremont,5,5,4,88.79,61.69
+Wicked Choccy's,United States,New Hampshire,Dover,5,5,5,88.75,57.85
+Lot's O' Nuts,United States,California,Moreno Valley,6,6,4,88.68,62.18
+Lot's O' Nuts,United States,Illinois,Rockford,4,4,4,88.68,62.38
+Wicked Choccy's,United States,New York,Auburn,9,3,2,88.5,57.78
+Wicked Choccy's,United States,Utah,Salt Lake City,4,4,4,88.5,57.78
+Wicked Choccy's,Canada,Nova Scotia,Halifax,6,6,5,87.5,56.900000000000006
+Lot's O' Nuts,United States,Washington,Spokane,3,3,3,86.39999999999999,58.3
+Lot's O' Nuts,United States,California,Riverside,10,10,7,86.18,58.68
+Lot's O' Nuts,United States,Virginia,Newport News,7,5,4,86.18,58.78
+Lot's O' Nuts,United States,Colorado,Pueblo,4,4,3,85.96000000000001,59.96
+Lot's O' Nuts,United States,Michigan,Grand Rapids,5,5,4,85.85,58.55
+Lot's O' Nuts,United States,Michigan,Midland,6,6,4,85.74000000000001,59.64
+Lot's O' Nuts,United States,Michigan,Westland,7,4,2,85.52000000000001,58.32
+Lot's O' Nuts,United States,Virginia,Alexandria,6,4,3,85.52,59.72
+Lot's O' Nuts,United States,Tennessee,Franklin,10,7,5,85.41,59.11
+Lot's O' Nuts,United States,Massachusetts,Franklin,6,5,5,85.41,59.21
+Lot's O' Nuts,United States,Illinois,Naperville,5,5,3,85.30000000000001,59.4
+Wicked Choccy's,United States,Virginia,Hampton,5,4,3,85.25,55.47
+Lot's O' Nuts,United States,Kansas,Wichita,6,6,5,85.19,59.39
+Lot's O' Nuts,United States,New Hampshire,Dover,4,4,3,85.08,59.379999999999995
+Lot's O' Nuts,United States,Wisconsin,Madison,7,5,4,84.97,59.87
+Wicked Choccy's,United States,Arizona,Glendale,7,7,5,84.5,55.06
+The Other Factory,United States,California,Los Angeles,5,5,5,84.25,22.25
+Wicked Choccy's,United States,Illinois,Skokie,5,5,4,84.0,54.72
+Wicked Choccy's,United States,Montana,Great Falls,5,3,2,83.25,54.31
+Wicked Choccy's,United States,Tennessee,Johnson City,5,4,2,83.0,54.04
+Wicked Choccy's,United States,Texas,Mcallen,8,7,4,83.0,54.04
+Lot's O' Nuts,United States,Virginia,Hampton,6,4,3,82.8,55.6
+Lot's O' Nuts,United States,California,Fairfield,5,2,2,82.58,57.480000000000004
+Wicked Choccy's,United States,California,Santa Ana,5,4,3,82.5,53.7
+Wicked Choccy's,United States,Alabama,Huntsville,6,5,4,82.25,53.629999999999995
+Lot's O' Nuts,United States,Connecticut,Manchester,6,4,3,82.14,57.44
+Lot's O' Nuts,United States,Indiana,La Porte,6,4,2,82.03,56.43
+Lot's O' Nuts,United States,New Jersey,Morristown,6,5,5,81.92,56.519999999999996
+Lot's O' Nuts,United States,North Carolina,Greensboro,7,6,5,81.92,56.72
+Lot's O' Nuts,United States,Michigan,Saginaw,5,4,2,81.81,56.61
+Lot's O' Nuts,United States,Illinois,Quincy,6,5,4,81.81,57.01
+Lot's O' Nuts,United States,Minnesota,Lakeville,4,4,3,81.7,56.8
+Lot's O' Nuts,United States,Tennessee,Jackson,6,5,4,81.59,56.99
+Lot's O' Nuts,United States,Connecticut,Milford,4,2,2,81.59,56.190000000000005
+Wicked Choccy's,United States,Texas,Carrollton,6,5,4,81.0,52.88
+Wicked Choccy's,United States,Nevada,North Las Vegas,7,5,5,80.5,52.54
+Secret Factory,United States,Mississippi,Jackson,1,1,1,80.0,40.0
+Secret Factory,United States,Massachusetts,Lawrence,1,1,1,80.0,40.0
+Secret Factory,United States,Virginia,Richmond,1,1,1,80.0,40.0
+Secret Factory,United States,New York,Yonkers,1,1,1,80.0,40.0
+Secret Factory,United States,Illinois,Rockford,1,1,1,80.0,40.0
+Wicked Choccy's,United States,North Carolina,Burlington,5,5,3,79.75,51.92999999999999
+Wicked Choccy's,United States,North Carolina,Greensboro,5,5,5,79.5,51.66
+Lot's O' Nuts,United States,Wisconsin,Kenosha,6,4,3,79.2,54.3
+Lot's O' Nuts,United States,Arizona,Scottsdale,5,4,4,79.2,53.6
+Lot's O' Nuts,United States,Texas,Pharr,4,3,2,79.2,54.0
+Wicked Choccy's,United States,Ohio,Marion,8,6,6,79.0,51.52
+Lot's O' Nuts,United States,California,Chico,7,5,3,78.76,54.46
+Lot's O' Nuts,United States,South Carolina,Florence,5,5,4,78.76,53.96
+Wicked Choccy's,United States,Texas,Grand Prairie,7,4,4,78.75,51.25
+Lot's O' Nuts,United States,Texas,Bryan,4,3,2,78.65,54.25
+Lot's O' Nuts,United States,Iowa,Des Moines,5,4,2,78.65,54.05
+Lot's O' Nuts,United States,Texas,Grand Prairie,6,6,5,78.65,54.449999999999996
+Wicked Choccy's,United States,Wisconsin,Superior,6,3,2,78.5,51.18
+Wicked Choccy's,United States,New York,Yonkers,6,4,3,78.5,51.18
+Lot's O' Nuts,United States,Florida,Apopka,5,5,3,78.32000000000001,54.32
+Lot's O' Nuts,United States,Alabama,Montgomery,4,4,3,78.32,54.019999999999996
+Lot's O' Nuts,United States,North Carolina,Durham,6,6,5,78.21000000000001,54.31
+Lot's O' Nuts,Canada,Prince Edward Island,Charlottetown,6,6,3,78.1,54.9
+Wicked Choccy's,United States,Florida,Pembroke Pines,6,3,2,78.0,50.839999999999996
+Lot's O' Nuts,United States,Louisiana,Monroe,6,4,3,77.99000000000001,53.989999999999995
+Lot's O' Nuts,United States,Indiana,Lafayette,6,4,3,77.88,54.879999999999995
+Wicked Choccy's,United States,Indiana,Lafayette,6,6,6,77.75,50.77
+Wicked Choccy's,United States,California,Pomona,4,3,3,77.75,50.56999999999999
+Wicked Choccy's,United States,Colorado,Broomfield,5,3,2,76.75,49.89
+Wicked Choccy's,United States,Michigan,Westland,6,5,3,76.5,49.82
+Wicked Choccy's,United States,Ohio,Akron,7,6,6,76.25,49.75
+Wicked Choccy's,United States,Iowa,Des Moines,7,6,4,76.25,49.75
+Wicked Choccy's,United States,Massachusetts,Lowell,6,6,5,76.25,49.55
+Lot's O' Nuts,United States,Utah,Pleasant Grove,4,3,1,75.27,51.97
+Wicked Choccy's,United States,Illinois,Bolingbrook,5,3,2,75.25,49.07
+Wicked Choccy's,United States,Alabama,Florence,4,3,3,75.25,48.87
+Wicked Choccy's,United States,Illinois,Highland Park,6,4,3,75.25,49.07
+Secret Factory,United States,Texas,Pasadena,3,3,3,75.0,46.6
+Wicked Choccy's,Canada,New Brunswick,Moncton,4,4,4,75.0,49.0
+Lot's O' Nuts,United States,Florida,Boynton Beach,7,5,4,74.94,51.64
+Wicked Choccy's,United States,Ohio,Lorain,4,4,4,73.0,47.64
+Lot's O' Nuts,Canada,Alberta,Edmonton,6,4,1,72.0,49.0
+Lot's O' Nuts,United States,Michigan,Dearborn,4,2,1,72.0,49.5
+Wicked Choccy's,United States,Virginia,Waynesboro,7,6,3,72.0,46.96
+Lot's O' Nuts,United States,Ohio,Cincinnati,6,5,5,71.78,49.78
+Lot's O' Nuts,United States,Illinois,Bloomington,5,4,4,71.56,49.36
+Wicked Choccy's,United States,North Carolina,Wilmington,4,4,4,71.5,46.62
+Wicked Choccy's,United States,Missouri,Columbia,5,3,3,71.5,46.62
+Wicked Choccy's,United States,Connecticut,Middletown,5,5,5,71.5,46.62
+Lot's O' Nuts,United States,New York,Watertown,5,5,5,71.45,49.85
+Lot's O' Nuts,United States,New Hampshire,Concord,8,8,6,71.34,49.24
+Wicked Choccy's,United States,Georgia,Marietta,4,4,3,71.25,46.349999999999994
+Wicked Choccy's,United States,Washington,Bellingham,2,2,2,71.25,46.55
+Lot's O' Nuts,United States,Arkansas,Jonesboro,4,3,2,71.23,48.93
+Wicked Choccy's,United States,Virginia,Suffolk,5,4,3,71.0,46.28
+Lot's O' Nuts,United States,Massachusetts,Revere,5,4,3,70.79,49.59
+Wicked Choccy's,United States,Indiana,Lawrence,3,3,3,70.5,45.94
+Lot's O' Nuts,United States,Illinois,Skokie,6,4,3,70.24000000000001,49.64
+Lot's O' Nuts,United States,Arizona,Avondale,3,3,3,68.4,46.7
+Lot's O' Nuts,United States,Virginia,Harrisonburg,4,3,2,68.4,47.2
+Lot's O' Nuts,United States,North Carolina,Burlington,5,4,4,68.18,47.08
+Lot's O' Nuts,United States,Missouri,Saint Louis,4,4,3,68.18,47.08
+Lot's O' Nuts,United States,New Jersey,Belleville,5,4,3,68.07000000000001,45.87
+Lot's O' Nuts,United States,North Carolina,Asheville,5,5,5,67.85,47.15
+Lot's O' Nuts,United States,Tennessee,Johnson City,7,5,3,67.74000000000001,47.24
+Lot's O' Nuts,United States,New York,Utica,5,4,3,67.30000000000001,47.4
+Wicked Choccy's,United States,Washington,Pasco,3,3,2,67.25,43.83
+Wicked Choccy's,United States,California,Stockton,3,3,3,66.25,43.15
+Wicked Choccy's,United States,Alabama,Mobile,4,3,3,66.25,43.15
+Wicked Choccy's,United States,Utah,Orem,5,4,4,66.25,43.15
+Wicked Choccy's,United States,Texas,Pasadena,6,5,4,66.0,42.88
+Wicked Choccy's,United States,Arizona,Gilbert,6,5,4,65.75,42.81
+Wicked Choccy's,United States,North Carolina,Raleigh,7,6,6,65.0,42.4
+Lot's O' Nuts,United States,Connecticut,Meriden,7,6,4,64.8,44.6
+Wicked Choccy's,United States,Connecticut,Manchester,5,4,3,64.75,42.13
+Lot's O' Nuts,United States,Tennessee,Murfreesboro,7,4,3,64.69,44.89
+Wicked Choccy's,United States,New Jersey,Perth Amboy,6,5,4,64.5,42.06
+Wicked Choccy's,United States,Michigan,Roseville,4,4,3,64.5,42.06
+Lot's O' Nuts,United States,Utah,Salt Lake City,4,2,2,64.47,43.47
+Lot's O' Nuts,United States,Texas,Plano,6,6,3,64.47,44.27
+Lot's O' Nuts,United States,Texas,Amarillo,6,5,4,64.47,43.87
+Lot's O' Nuts,United States,Texas,Round Rock,5,5,3,64.47,43.769999999999996
+Lot's O' Nuts,United States,California,Redondo Beach,6,5,3,64.36,44.56
+Lot's O' Nuts,United States,New York,Mount Vernon,5,5,4,64.25,43.95
+Lot's O' Nuts,United States,Arizona,Tempe,7,5,4,64.25,44.650000000000006
+Lot's O' Nuts,United States,Missouri,Columbia,5,4,3,64.14,44.24
+Wicked Choccy's,United States,Ohio,Troy,5,5,3,64.0,41.72
+Wicked Choccy's,United States,California,Sacramento,7,6,5,64.0,41.72
+Lot's O' Nuts,United States,California,Sacramento,6,5,4,63.81,44.61
+Wicked Choccy's,United States,California,San Bernardino,4,3,3,63.75,41.650000000000006
+Lot's O' Nuts,United States,Arizona,Yuma,3,3,3,63.59,44.19
+Wicked Choccy's,United States,New Mexico,Carlsbad,5,4,3,63.25,41.11
+Lot's O' Nuts,United States,Iowa,Marion,4,3,3,63.150000000000006,44.550000000000004
+Wicked Choccy's,United States,Alabama,Montgomery,4,3,3,62.75,40.769999999999996
+Wicked Choccy's,United States,New York,New Rochelle,7,5,5,62.75,40.769999999999996
+Wicked Choccy's,United States,Illinois,Quincy,3,3,3,62.75,40.97
+Wicked Choccy's,United States,Wisconsin,Franklin,4,4,3,62.5,40.7
+Wicked Choccy's,United States,Tennessee,Columbia,5,3,3,62.5,40.7
+Wicked Choccy's,United States,Michigan,Trenton,5,4,3,62.0,40.36
+Wicked Choccy's,United States,Virginia,Salem,5,5,5,62.0,40.36
+The Other Factory,United States,Texas,Houston,4,4,4,61.75,4.75
+Wicked Choccy's,United States,Tennessee,Knoxville,6,5,5,61.25,39.949999999999996
+Lot's O' Nuts,United States,California,Oxnard,4,3,3,61.2,41.4
+Lot's O' Nuts,United States,Massachusetts,New Bedford,3,2,2,61.2,41.7
+Lot's O' Nuts,United States,Texas,Irving,6,6,4,61.09,41.99
+Lot's O' Nuts,United States,Illinois,Park Ridge,3,3,3,61.089999999999996,41.79
+Lot's O' Nuts,United States,New York,Hempstead,5,4,3,60.760000000000005,41.760000000000005
+Lot's O' Nuts,United States,North Carolina,Wilmington,5,5,5,60.65,41.55
+Lot's O' Nuts,United States,Minnesota,Roseville,5,3,2,60.32000000000001,42.42
+Wicked Choccy's,United States,Rhode Island,Cranston,4,4,4,60.25,39.269999999999996
+Wicked Choccy's,United States,Texas,Corpus Christi,5,5,3,60.25,39.27
+Lot's O' Nuts,United States,California,Vallejo,5,5,3,60.21,42.21
+Secret Factory,United States,Illinois,Elmhurst,1,1,1,60.0,30.0
+Secret Factory,United States,Delaware,Newark,1,1,1,60.0,30.0
+Secret Factory,United States,New York,Auburn,1,1,1,60.0,30.0
+Secret Factory,United States,New York,Hempstead,1,1,1,60.0,30.0
+Secret Factory,United States,Colorado,Pueblo,1,1,1,60.0,48.0
+Secret Factory,United States,Michigan,Trenton,1,1,1,60.0,30.0
+Secret Factory,United States,Arkansas,Fayetteville,1,1,1,60.0,30.0
+Lot's O' Nuts,United States,Colorado,Fort Collins,6,5,4,59.77,41.97
+Wicked Choccy's,United States,California,Bakersfield,4,3,3,59.75,38.93
+The Other Factory,United States,California,San Francisco,7,7,7,58.5,4.5
+Wicked Choccy's,United States,Arizona,Chandler,5,4,4,58.5,37.98
+Lot's O' Nuts,United States,Texas,Beaumont,3,3,2,57.6,38.8
+Lot's O' Nuts,United States,Texas,Odessa,4,3,3,57.6,39.9
+Lot's O' Nuts,United States,California,San Bernardino,5,4,3,57.6,39.2
+Lot's O' Nuts,United States,Georgia,Athens,4,3,3,57.6,39.7
+Lot's O' Nuts,United States,Nevada,Reno,3,2,2,57.599999999999994,39.3
+Wicked Choccy's,United States,California,Moreno Valley,3,3,3,57.5,37.5
+Lot's O' Nuts,United States,California,Concord,5,5,4,57.49,38.89
+Lot's O' Nuts,United States,New Mexico,Carlsbad,6,6,4,57.49,39.29
+Lot's O' Nuts,United States,Florida,Plantation,4,3,2,57.27,39.97
+Lot's O' Nuts,United States,North Dakota,Fargo,5,4,2,57.160000000000004,39.66
+Wicked Choccy's,United States,Washington,Kent,5,3,3,57.0,37.16
+Wicked Choccy's,United States,Oklahoma,Oklahoma City,7,5,5,57.0,37.16
+Lot's O' Nuts,United States,Minnesota,Rochester,6,6,5,56.94,39.44
+Lot's O' Nuts,United States,Texas,Corpus Christi,3,3,2,56.83,39.53
+Wicked Choccy's,United States,North Carolina,Concord,5,4,4,56.75,36.89
+Lot's O' Nuts,United States,North Carolina,Wilson,4,4,3,56.61,39.91
+Lot's O' Nuts,United States,Oregon,Gresham,3,3,2,56.61,39.91
+Wicked Choccy's,United States,Massachusetts,Quincy,3,3,2,56.5,36.82
+Lot's O' Nuts,United States,New York,Rome,4,3,2,56.28,39.480000000000004
+Lot's O' Nuts,United States,Mississippi,Southaven,5,4,2,56.17,39.57
+Wicked Choccy's,United States,New York,Buffalo,3,2,2,55.5,36.14
+Wicked Choccy's,United States,Texas,Brownsville,3,2,2,55.25,35.87
+Wicked Choccy's,United States,Maine,Bangor,2,2,1,55.25,36.07
+Wicked Choccy's,United States,California,Redondo Beach,2,1,1,55.25,35.87
+Lot's O' Nuts,United States,Indiana,New Albany,4,2,1,54.0,36.6
+Wicked Choccy's,United States,California,Santa Barbara,4,4,3,54.0,35.12
+Lot's O' Nuts,United States,Alabama,Hoover,4,3,2,54.0,37.3
+Wicked Choccy's,United States,California,Chico,3,3,2,54.0,35.12
+Lot's O' Nuts,United States,Ohio,Lorain,5,4,3,53.78,36.480000000000004
+Lot's O' Nuts,United States,Alabama,Auburn,5,4,3,53.78,36.379999999999995
+Lot's O' Nuts,United States,Oregon,Tigard,6,5,3,53.56,37.16
+Lot's O' Nuts,United States,California,Stockton,3,3,3,53.56,37.06
+Lot's O' Nuts,United States,New Jersey,Passaic,3,2,1,53.56,37.46
+Wicked Choccy's,United States,California,Riverside,4,3,3,53.5,34.78
+Lot's O' Nuts,United States,Florida,Coral Springs,5,4,3,53.34,36.84
+Lot's O' Nuts,United States,North Carolina,Greenville,5,4,4,53.34,37.14
+Lot's O' Nuts,United States,Illinois,Des Plaines,4,3,2,53.34,37.44
+Wicked Choccy's,United States,New York,Watertown,5,5,5,53.25,34.709999999999994
+Lot's O' Nuts,United States,Florida,Tamarac,4,4,2,53.120000000000005,37.22
+Lot's O' Nuts,United States,Illinois,Saint Charles,4,3,2,52.900000000000006,36.900000000000006
+Lot's O' Nuts,United States,Wisconsin,Superior,3,2,1,52.68,37.08
+Wicked Choccy's,United States,North Dakota,Fargo,2,1,1,52.5,34.3
+Lot's O' Nuts,United States,Texas,Bedford,2,1,1,52.35,37.35
+Wicked Choccy's,United States,New York,Mount Vernon,3,2,2,52.25,34.03
+The Other Factory,United States,Washington,Seattle,4,3,3,52.0,4.0
+Wicked Choccy's,Canada,Prince Edward Island,Charlottetown,4,2,2,52.0,33.76
+Wicked Choccy's,United States,Vermont,Burlington,5,5,4,51.75,33.69
+Wicked Choccy's,United States,California,Roseville,4,3,3,51.5,33.62
+Wicked Choccy's,United States,New Jersey,East Orange,4,3,2,51.25,33.35
+Wicked Choccy's,United States,Louisiana,Lafayette,5,5,4,51.25,33.35
+Wicked Choccy's,United States,Tennessee,Clarksville,4,4,3,50.75,33.01
+Lot's O' Nuts,United States,Ohio,Bowling Green,4,3,2,50.400000000000006,34.7
+Lot's O' Nuts,United States,Illinois,Peoria,4,4,3,50.400000000000006,34.4
+Lot's O' Nuts,United States,Oklahoma,Broken Arrow,3,3,3,50.4,35.0
+Lot's O' Nuts,United States,California,Huntington Beach,5,5,4,50.18,34.58
+Lot's O' Nuts,United States,Maine,Bangor,3,3,2,50.07,34.07
+Lot's O' Nuts,United States,Tennessee,Smyrna,5,5,4,49.96,33.96
+Lot's O' Nuts,United States,New Mexico,Santa Fe,2,2,2,49.849999999999994,34.05
+Wicked Choccy's,United States,Florida,Deltona,4,4,3,49.75,32.33
+Lot's O' Nuts,United States,Idaho,Pocatello,4,4,3,49.74,34.14
+Lot's O' Nuts,United States,Colorado,Parker,5,2,2,49.63,34.93
+Lot's O' Nuts,United States,Washington,Edmonds,5,5,4,49.52,34.32
+Lot's O' Nuts,United States,California,Oceanside,4,4,4,49.52,34.72
+Wicked Choccy's,United States,Tennessee,Jackson,3,3,2,49.5,32.26
+Wicked Choccy's,United States,Texas,Amarillo,4,3,3,49.5,32.26
+Wicked Choccy's,United States,Virginia,Newport News,4,3,2,49.25,31.990000000000002
+Lot's O' Nuts,United States,Wisconsin,Eau Claire,4,4,3,49.19,34.89
+Lot's O' Nuts,United States,North Carolina,Gastonia,3,2,1,49.08,34.879999999999995
+Wicked Choccy's,United States,California,Westminster,4,4,2,49.0,31.92
+Lot's O' Nuts,United States,Michigan,Dearborn Heights,4,2,2,48.97,34.87
+Wicked Choccy's,United States,Wisconsin,Madison,3,3,3,48.75,31.85
+Wicked Choccy's,United States,Wisconsin,Kenosha,3,2,2,48.75,31.65
+Wicked Choccy's,United States,Michigan,Midland,5,4,3,48.0,31.24
+Wicked Choccy's,United States,Delaware,Dover,6,6,5,48.0,31.24
+Sugar Shack,United States,New York,New York City,8,8,8,47.97,24.92
+Wicked Choccy's,United States,Michigan,Lansing,3,2,2,47.75,31.17
+Wicked Choccy's,United States,Georgia,Athens,4,4,4,47.5,30.9
+Lot's O' Nuts,United States,California,Santa Clara,3,3,3,46.800000000000004,31.9
+Lot's O' Nuts,United States,Utah,West Jordan,4,3,2,46.8,31.8
+Lot's O' Nuts,United States,Texas,Haltom City,4,4,2,46.58,32.28
+Wicked Choccy's,United States,New York,Troy,5,2,2,46.5,30.22
+Lot's O' Nuts,United States,California,Temecula,3,2,1,46.47,32.47
+Lot's O' Nuts,United States,Utah,Orem,4,4,4,46.47,32.47
+Lot's O' Nuts,United States,Kansas,Overland Park,3,3,2,46.47,31.97
+Lot's O' Nuts,United States,Oregon,Eugene,4,3,1,46.36,31.659999999999997
+Wicked Choccy's,United States,California,Apple Valley,3,3,3,46.25,30.15
+Wicked Choccy's,United States,California,Morgan Hill,3,2,1,46.25,30.15
+Lot's O' Nuts,United States,North Carolina,Cary,4,4,3,46.25,32.15
+Lot's O' Nuts,United States,Illinois,Oswego,3,3,1,46.25,31.95
+Wicked Choccy's,United States,Minnesota,Eagan,5,4,3,46.25,30.15
+Lot's O' Nuts,United States,Indiana,South Bend,3,2,1,46.25,31.65
+Lot's O' Nuts,United States,Colorado,Thornton,3,2,1,46.14,31.740000000000002
+Lot's O' Nuts,United States,Rhode Island,Woonsocket,3,3,2,46.03,32.129999999999995
+Lot's O' Nuts,United States,Texas,Mesquite,4,3,2,46.03,31.93
+Lot's O' Nuts,United States,California,Camarillo,4,3,2,45.92,32.42
+Lot's O' Nuts,United States,Texas,Mansfield,2,2,2,45.92,32.42
+Lot's O' Nuts,United States,Minnesota,Saint Cloud,3,2,1,45.81,32.41
+Wicked Choccy's,United States,Georgia,Smyrna,5,4,2,45.75,29.810000000000002
+Wicked Choccy's,United States,California,Costa Mesa,5,5,4,45.75,29.81
+Lot's O' Nuts,United States,Ohio,Cuyahoga Falls,3,3,3,45.7,32.1
+Wicked Choccy's,United States,New York,Utica,3,2,2,45.5,29.539999999999996
+Wicked Choccy's,United States,Georgia,Macon,3,3,3,45.5,29.54
+Lot's O' Nuts,United States,California,Burbank,3,1,1,45.370000000000005,32.370000000000005
+Lot's O' Nuts,United States,Georgia,Woodstock,1,1,1,45.37,32.37
+Wicked Choccy's,United States,Pennsylvania,York,3,2,2,45.0,29.4
+Wicked Choccy's,United States,Pennsylvania,Allentown,3,1,1,45.0,29.4
+Wicked Choccy's,United States,Florida,Pompano Beach,3,2,2,45.0,29.4
+Wicked Choccy's,United States,Nevada,Las Vegas,3,3,3,44.75,29.13
+Wicked Choccy's,United States,Washington,Spokane,4,4,4,44.5,29.06
+Wicked Choccy's,United States,Texas,Laredo,4,3,2,44.0,28.72
+Wicked Choccy's,United States,New Jersey,Belleville,5,4,3,43.75,28.449999999999996
+Wicked Choccy's,United States,Alabama,Decatur,3,3,3,43.5,28.38
+Wicked Choccy's,United States,Tennessee,Hendersonville,3,3,2,43.5,28.380000000000003
+Wicked Choccy's,United States,New Jersey,Plainfield,3,3,3,43.25,28.11
+Wicked Choccy's,United States,Oklahoma,Muskogee,3,3,2,43.25,28.11
+Lot's O' Nuts,United States,Texas,Lubbock,3,2,1,43.2,28.9
+Lot's O' Nuts,United States,Texas,Port Arthur,6,5,3,43.2,29.5
+Lot's O' Nuts,United States,California,Danville,2,2,1,43.2,29.3
+Lot's O' Nuts,United States,Tennessee,Clarksville,3,3,2,43.2,29.1
+Lot's O' Nuts,United States,Virginia,Waynesboro,3,3,3,43.09,29.290000000000003
+Lot's O' Nuts,United States,Texas,Coppell,3,3,2,43.089999999999996,29.590000000000003
+Wicked Choccy's,United States,Oregon,Gresham,2,2,2,43.0,28.04
+Wicked Choccy's,United States,Connecticut,Meriden,3,3,3,43.0,28.04
+Wicked Choccy's,United States,California,Inglewood,5,4,3,43.0,28.04
+Wicked Choccy's,United States,Tennessee,Smyrna,2,2,2,43.0,28.04
+Lot's O' Nuts,United States,Washington,Kent,3,3,1,42.980000000000004,29.18
+Lot's O' Nuts,United States,Virginia,Suffolk,5,5,4,42.980000000000004,29.48
+Lot's O' Nuts,United States,New Jersey,Vineland,4,3,2,42.980000000000004,29.98
+Wicked Choccy's,United States,Utah,Logan,2,2,1,42.75,27.77
+Lot's O' Nuts,United States,Texas,Waco,4,4,3,42.54,29.84
+Wicked Choccy's,United States,Arizona,Tempe,4,3,2,42.5,27.7
+Secret Factory,United States,Rhode Island,Warwick,2,2,2,42.5,21.3
+Wicked Choccy's,United States,Indiana,South Bend,3,2,1,42.5,27.700000000000003
+Lot's O' Nuts,United States,Montana,Helena,2,2,1,42.43,29.43
+Lot's O' Nuts,United States,North Carolina,Thomasville,3,3,2,42.43,29.63
+Lot's O' Nuts,United States,Texas,Grapevine,2,2,1,42.43,29.43
+Lot's O' Nuts,United States,Ohio,Mentor,4,2,1,42.32,29.52
+The Other Factory,United States,Virginia,Springfield,3,3,3,42.25,3.25
+The Other Factory,United States,New Jersey,Lakewood,2,2,2,42.25,3.25
+Wicked Choccy's,United States,Louisiana,Lake Charles,2,2,2,42.25,27.43
+Lot's O' Nuts,United States,Georgia,Marietta,3,2,2,42.21,29.61
+Lot's O' Nuts,United States,Michigan,Lansing,5,3,2,42.1,29.9
+Wicked Choccy's,United States,Arkansas,Fayetteville,4,4,4,42.0,27.36
+Wicked Choccy's,United States,California,Rancho Cucamonga,3,3,3,42.0,27.36
+Wicked Choccy's,United States,Wisconsin,Appleton,2,2,2,41.5,27.02
+Wicked Choccy's,United States,California,Hesperia,3,3,3,41.5,27.02
+Wicked Choccy's,United States,Indiana,Greenwood,2,1,1,41.25,26.95
+Wicked Choccy's,United States,California,Mission Viejo,3,2,2,40.25,26.269999999999996
+Secret Factory,United States,Ohio,Akron,1,1,1,40.0,20.0
+Secret Factory,United States,Florida,Tallahassee,1,1,1,40.0,32.0
+Secret Factory,United States,New York,Rochester,1,1,1,40.0,20.0
+Secret Factory,United States,Oregon,Salem,1,1,1,40.0,20.0
+Secret Factory,United States,Kentucky,Henderson,1,1,1,40.0,20.0
+Wicked Choccy's,United States,North Carolina,Greenville,4,4,3,40.0,26.0
+Secret Factory,United States,Tennessee,Murfreesboro,1,1,1,40.0,20.0
+Wicked Choccy's,United States,Texas,College Station,2,2,2,39.75,25.93
+Wicked Choccy's,United States,Oklahoma,Lawton,3,3,2,39.75,25.93
+Lot's O' Nuts,United States,Oregon,Hillsboro,3,2,2,39.6,27.5
+Lot's O' Nuts,United States,California,Pomona,3,3,3,39.6,27.5
+Lot's O' Nuts,United States,Kansas,Olathe,3,3,2,39.6,27.0
+Wicked Choccy's,United States,New Jersey,Vineland,4,4,4,39.5,25.66
+Lot's O' Nuts,United States,North Carolina,Monroe,4,4,4,39.38,27.18
+Lot's O' Nuts,United States,Texas,Garland,3,2,2,39.38,26.58
+Lot's O' Nuts,United States,California,Santa Barbara,3,3,3,39.379999999999995,26.580000000000002
+Lot's O' Nuts,United States,Ohio,Kent,3,3,2,39.27,27.17
+Lot's O' Nuts,United States,Wisconsin,Wausau,3,3,1,39.27,26.87
+Lot's O' Nuts,United States,New York,Freeport,4,4,4,39.27,26.97
+Wicked Choccy's,United States,Florida,Fort Lauderdale,4,4,4,39.25,25.59
+Wicked Choccy's,United States,California,Oceanside,4,3,2,39.25,25.59
+Lot's O' Nuts,United States,Texas,Harlingen,3,3,2,39.16,26.76
+Lot's O' Nuts,United States,California,Torrance,3,3,2,39.05,27.25
+Wicked Choccy's,United States,Michigan,Ann Arbor,2,2,2,39.0,25.32
+Wicked Choccy's,United States,Washington,Marysville,1,1,1,39.0,25.32
+Wicked Choccy's,United States,Colorado,Pueblo,3,3,3,39.0,25.32
+Lot's O' Nuts,United States,Florida,Saint Petersburg,5,5,5,38.94,27.240000000000002
+Lot's O' Nuts,United States,California,Lancaster,3,3,2,38.83,27.03
+Lot's O' Nuts,United States,Missouri,Saint Charles,3,3,2,38.83,27.03
+Wicked Choccy's,United States,Idaho,Pocatello,3,3,2,38.75,25.25
+Lot's O' Nuts,United States,Michigan,Canton,2,2,2,38.72,27.42
+Lot's O' Nuts,United States,West Virginia,Wheeling,2,2,2,38.72,27.42
+Lot's O' Nuts,United States,Michigan,Ann Arbor,3,2,1,38.72,27.419999999999998
+Lot's O' Nuts,United States,Minnesota,Saint Paul,2,2,2,38.39,27.39
+Wicked Choccy's,United States,Ohio,Bowling Green,4,3,2,38.25,24.91
+Wicked Choccy's,United States,Mississippi,Gulfport,2,2,2,37.75,24.57
+Wicked Choccy's,United States,Iowa,Dubuque,1,1,1,37.5,24.5
+Wicked Choccy's,Canada,British Columbia,Vancouver,4,4,2,37.5,24.5
+Wicked Choccy's,United States,California,Salinas,3,2,2,37.5,24.5
+Wicked Choccy's,United States,California,Visalia,2,1,1,37.5,24.5
+Wicked Choccy's,United States,Texas,Harlingen,2,2,2,37.5,24.5
+Wicked Choccy's,United States,Louisiana,Bossier City,3,2,1,37.25,24.23
+Wicked Choccy's,United States,Pennsylvania,Chester,5,4,3,37.25,24.23
+Wicked Choccy's,United States,Arizona,Avondale,3,3,2,36.75,23.89
+Wicked Choccy's,United States,North Carolina,Durham,3,3,3,36.75,23.89
+Wicked Choccy's,United States,California,Oxnard,4,4,3,36.75,23.89
+Wicked Choccy's,United States,Texas,Allen,3,3,2,36.5,23.82
+Wicked Choccy's,United States,California,Danville,2,2,1,36.0,23.479999999999997
+Lot's O' Nuts,United States,Illinois,Woodstock,2,2,2,36.0,25.0
+Lot's O' Nuts,United States,California,Encinitas,4,2,2,36.0,24.5
+Lot's O' Nuts,United States,Ohio,Grove City,1,1,1,36.0,24.0
+Lot's O' Nuts,United States,Washington,Des Moines,4,3,3,36.0,24.0
+Lot's O' Nuts,United States,Wisconsin,Green Bay,2,2,2,36.0,24.6
+Lot's O' Nuts,United States,Pennsylvania,Bethlehem,3,3,2,36.0,24.2
+Lot's O' Nuts,United States,Tennessee,Hendersonville,2,2,2,36.0,24.7
+Lot's O' Nuts,United States,Louisiana,Bossier City,2,2,2,36.0,25.0
+Lot's O' Nuts,United States,California,Laguna Niguel,3,3,3,36.0,24.2
+Lot's O' Nuts,United States,California,Sunnyvale,3,2,2,36.0,24.7
+Lot's O' Nuts,United States,Texas,Brownsville,4,4,4,36.0,24.2
+Lot's O' Nuts,United States,Texas,Pearland,2,2,2,36.0,24.3
+Lot's O' Nuts,United States,California,San Clemente,2,1,1,36.0,25.0
+Lot's O' Nuts,United States,Ohio,Marion,5,5,4,35.89,24.69
+Wicked Choccy's,United States,California,Vacaville,1,1,1,35.75,23.21
+The Other Factory,United States,Alabama,Huntsville,2,2,2,35.75,2.75
+Wicked Choccy's,United States,Oregon,Tigard,2,2,2,35.75,23.209999999999997
+Lot's O' Nuts,United States,New Jersey,Orange,3,3,2,35.67,24.87
+Lot's O' Nuts,United States,Pennsylvania,Reading,3,3,3,35.67,24.47
+Lot's O' Nuts,United States,Washington,Bellevue,4,4,4,35.56,24.66
+Lot's O' Nuts,United States,Illinois,Freeport,3,3,1,35.56,24.66
+Lot's O' Nuts,United States,Massachusetts,Andover,3,2,1,35.56,24.96
+Wicked Choccy's,United States,California,Chula Vista,2,2,2,35.5,23.14
+Wicked Choccy's,United States,Massachusetts,Cambridge,3,3,3,35.5,23.14
+Lot's O' Nuts,United States,Washington,Covington,2,2,1,35.34,24.939999999999998
+Lot's O' Nuts,United States,Georgia,Warner Robins,2,2,2,35.230000000000004,24.63
+Lot's O' Nuts,United States,Ohio,Medina,4,3,2,35.23,24.73
+Lot's O' Nuts,United States,California,Visalia,2,2,2,35.120000000000005,24.92
+Lot's O' Nuts,United States,Illinois,Frankfort,2,2,2,35.120000000000005,24.92
+Lot's O' Nuts,United States,Georgia,Macon,3,3,3,35.120000000000005,24.720000000000002
+Wicked Choccy's,United States,Washington,Covington,2,2,2,35.0,22.8
+Wicked Choccy's,United States,Texas,Lubbock,3,3,3,35.0,22.8
+Wicked Choccy's,United States,Indiana,La Porte,2,2,2,35.0,22.8
+Lot's O' Nuts,United States,California,San Gabriel,2,1,1,34.9,24.9
+Lot's O' Nuts,United States,New Mexico,Farmington,2,2,2,34.9,24.9
+Wicked Choccy's,United States,Colorado,Parker,3,2,2,34.0,22.12
+Wicked Choccy's,United States,North Carolina,Asheville,2,2,2,33.75,22.05
+Wicked Choccy's,United States,Utah,Murray,1,1,1,33.75,22.05
+Wicked Choccy's,United States,Illinois,Peoria,3,2,2,33.75,22.05
+Wicked Choccy's,United States,Kansas,Overland Park,3,3,2,33.5,21.78
+Wicked Choccy's,United States,Georgia,Roswell,3,3,3,33.5,21.78
+Wicked Choccy's,United States,Wisconsin,La Crosse,3,3,2,33.5,21.78
+Wicked Choccy's,United States,Ohio,Dublin,3,2,2,33.25,21.71
+Wicked Choccy's,United States,California,Concord,3,3,2,33.0,21.439999999999998
+Wicked Choccy's,United States,California,Santa Clara,3,2,2,32.5,21.099999999999998
+Wicked Choccy's,United States,Tennessee,Murfreesboro,3,3,3,32.5,21.1
+Wicked Choccy's,United States,Texas,Bedford,3,2,2,32.5,21.099999999999998
+Lot's O' Nuts,United States,Minnesota,Eagan,3,3,3,32.400000000000006,21.6
+Lot's O' Nuts,United States,Kentucky,Georgetown,3,3,3,32.400000000000006,22.1
+Lot's O' Nuts,United States,Idaho,Meridian,3,2,2,32.4,21.9
+Lot's O' Nuts,United States,Alabama,Tuscaloosa,2,2,2,32.4,22.5
+Lot's O' Nuts,United States,Massachusetts,Beverly,2,1,1,32.4,22.5
+Lot's O' Nuts,United States,Massachusetts,Cambridge,3,3,3,32.4,21.6
+Lot's O' Nuts,United States,Arizona,Sierra Vista,3,3,2,32.4,21.8
+Lot's O' Nuts,United States,Washington,Olympia,3,3,3,32.4,22.2
+Lot's O' Nuts,United States,Texas,San Marcos,3,1,1,32.4,22.5
+Lot's O' Nuts,United States,New York,Jamestown,2,2,2,32.4,21.8
+Lot's O' Nuts,United States,Arkansas,Rogers,1,1,1,32.4,21.6
+Lot's O' Nuts,United States,Nevada,Sparks,2,2,2,32.4,22.5
+Lot's O' Nuts,United States,Texas,Edinburg,2,2,1,32.29,21.689999999999998
+Lot's O' Nuts,United States,Illinois,Carol Stream,3,3,1,32.18,22.28
+Lot's O' Nuts,United States,Maryland,Rockville,4,3,2,32.07,22.47
+Lot's O' Nuts,United States,Connecticut,Bristol,5,5,3,32.07,21.97
+Lot's O' Nuts,United States,Texas,Tyler,3,3,1,32.07,22.17
+Lot's O' Nuts,United States,Idaho,Boise,4,3,3,31.96,22.46
+Lot's O' Nuts,United States,Arkansas,Hot Springs,3,3,2,31.96,22.36
+Lot's O' Nuts,United States,California,Escondido,3,3,3,31.96,22.26
+Lot's O' Nuts,United States,Michigan,Sterling Heights,2,2,2,31.96,21.96
+Lot's O' Nuts,United States,California,Lake Forest,3,3,2,31.85,22.45
+Lot's O' Nuts,United States,New Jersey,Clifton,2,2,1,31.85,22.049999999999997
+Lot's O' Nuts,United States,Florida,Sanford,2,2,1,31.740000000000002,22.439999999999998
+Lot's O' Nuts,United States,Tennessee,Lebanon,2,2,2,31.740000000000002,22.14
+Lot's O' Nuts,United States,Oklahoma,Edmond,2,2,1,31.63,22.23
+Lot's O' Nuts,United States,Michigan,Holland,2,2,2,31.63,22.43
+Lot's O' Nuts,United States,California,Apple Valley,3,3,2,31.63,22.43
+Lot's O' Nuts,United States,Texas,Conroe,1,1,1,31.41,22.41
+Lot's O' Nuts,United States,Mississippi,Gulfport,1,1,1,31.41,22.41
+Wicked Choccy's,United States,Illinois,Des Plaines,2,2,1,31.25,20.35
+Wicked Choccy's,United States,New Jersey,Passaic,3,2,1,31.25,20.35
+Wicked Choccy's,United States,Mississippi,Southaven,2,2,2,31.25,20.35
+Wicked Choccy's,United States,Utah,Pleasant Grove,3,3,2,31.25,20.35
+Wicked Choccy's,United States,Florida,Delray Beach,2,2,2,30.75,20.009999999999998
+Wicked Choccy's,United States,Ohio,Kent,2,2,2,30.75,20.009999999999998
+Wicked Choccy's,United States,Illinois,Carol Stream,2,2,1,30.75,20.009999999999998
+Wicked Choccy's,United States,Illinois,Naperville,3,3,3,30.25,19.67
+Wicked Choccy's,United States,Utah,Draper,2,2,2,30.25,19.67
+Wicked Choccy's,United States,California,Modesto,2,2,2,30.25,19.67
+Wicked Choccy's,United States,Florida,Apopka,2,2,2,30.25,19.67
+Wicked Choccy's,United States,Pennsylvania,Bethlehem,2,1,1,30.0,19.6
+Wicked Choccy's,United States,Nebraska,Fremont,3,3,3,30.0,19.6
+Wicked Choccy's,United States,California,Lake Forest,3,2,2,30.0,19.6
+Wicked Choccy's,United States,New Jersey,Morristown,1,1,1,30.0,19.6
+Wicked Choccy's,United States,North Carolina,Monroe,4,4,4,29.75,19.33
+Wicked Choccy's,United States,Florida,Daytona Beach,3,2,2,29.75,19.33
+Wicked Choccy's,United States,Massachusetts,Leominster,3,2,2,29.25,18.990000000000002
+Wicked Choccy's,United States,Pennsylvania,Altoona,2,1,1,29.25,18.990000000000002
+Wicked Choccy's,Canada,Saskatchewan,Regina,2,2,1,29.25,18.99
+Wicked Choccy's,United States,Minnesota,Moorhead,2,2,2,29.25,18.990000000000002
+Wicked Choccy's,United States,Kentucky,Florence,2,2,2,29.25,18.99
+Wicked Choccy's,United States,New Jersey,Westfield,3,3,2,29.0,18.919999999999998
+Wicked Choccy's,United States,Ohio,Hamilton,3,3,2,29.0,18.919999999999998
+Wicked Choccy's,United States,Washington,Vancouver,3,3,3,29.0,18.92
+Lot's O' Nuts,United States,Iowa,Dubuque,2,2,2,28.8,20.0
+Lot's O' Nuts,United States,Massachusetts,Leominster,2,2,2,28.8,19.2
+Lot's O' Nuts,United States,Delaware,Dover,3,3,3,28.8,19.7
+Lot's O' Nuts,United States,Indiana,Mishawaka,1,1,1,28.8,20.0
+Lot's O' Nuts,United States,Pennsylvania,Allentown,4,3,2,28.8,19.4
+Wicked Choccy's,United States,Minnesota,Maple Grove,2,2,1,28.5,18.58
+Lot's O' Nuts,United States,Washington,Pasco,3,3,2,28.47,19.47
+Lot's O' Nuts,United States,New York,New Rochelle,2,2,2,28.47,19.47
+Lot's O' Nuts,United States,California,La Mesa,2,2,1,28.25,19.65
+Lot's O' Nuts,United States,Connecticut,Middletown,4,3,3,28.14,19.740000000000002
+Lot's O' Nuts,United States,Utah,Logan,3,2,1,28.14,19.740000000000002
+Wicked Choccy's,United States,Tennessee,Bristol,3,3,2,28.0,18.240000000000002
+Lot's O' Nuts,United States,Washington,Renton,1,1,1,27.92,19.92
+Lot's O' Nuts,United States,Illinois,Elmhurst,2,2,2,27.92,19.92
+Lot's O' Nuts,United States,Texas,College Station,1,1,1,27.92,19.92
+Wicked Choccy's,United States,Florida,Palm Coast,2,2,2,27.0,17.560000000000002
+Wicked Choccy's,United States,Washington,Bellevue,2,2,2,27.0,17.560000000000002
+Sugar Shack,United States,Florida,Jacksonville,2,2,1,26.939999999999998,16.44
+Wicked Choccy's,United States,Florida,West Palm Beach,2,2,2,26.25,17.15
+Wicked Choccy's,United States,Michigan,Grand Rapids,2,2,2,26.25,17.15
+Wicked Choccy's,United States,South Carolina,Florence,1,1,1,26.25,17.15
+Wicked Choccy's,United States,Tennessee,Franklin,1,1,1,26.25,17.15
+Wicked Choccy's,United States,Illinois,Evanston,2,1,1,26.25,17.15
+Wicked Choccy's,United States,Illinois,Buffalo Grove,1,1,1,26.25,17.15
+Wicked Choccy's,United States,New Mexico,Clovis,1,1,1,26.25,17.15
+Wicked Choccy's,United States,Texas,The Colony,1,1,1,26.25,17.15
+Wicked Choccy's,United States,South Carolina,Summerville,1,1,1,26.0,16.88
+Wicked Choccy's,United States,Utah,Lehi,2,2,2,26.0,16.880000000000003
+The Other Factory,United States,New Jersey,Plainfield,1,1,1,26.0,2.0
+The Other Factory,United States,Tennessee,Memphis,1,1,1,26.0,2.0
+The Other Factory,United States,Delaware,Newark,2,2,2,26.0,2.0
+The Other Factory,United States,New York,Troy,1,1,1,26.0,2.0
+Wicked Choccy's,United States,Tennessee,Bartlett,1,1,1,26.0,16.88
+Wicked Choccy's,United States,Connecticut,Norwich,2,2,2,25.75,16.81
+Wicked Choccy's,United States,California,Fairfield,4,3,2,25.25,16.47
+Wicked Choccy's,United States,Connecticut,Bristol,2,2,2,25.25,16.47
+Wicked Choccy's,United States,West Virginia,Wheeling,2,2,1,25.25,16.47
+Lot's O' Nuts,United States,California,Mission Viejo,2,1,1,25.200000000000003,16.8
+Lot's O' Nuts,United States,Florida,Palm Coast,2,2,2,25.200000000000003,17.2
+Lot's O' Nuts,United States,Texas,The Colony,2,1,1,25.200000000000003,17.5
+Lot's O' Nuts,United States,Michigan,Lincoln Park,2,2,2,25.200000000000003,17.4
+Lot's O' Nuts,United States,Pennsylvania,York,2,2,2,25.200000000000003,16.8
+Lot's O' Nuts,United States,Montana,Great Falls,3,2,2,25.200000000000003,17.3
+Lot's O' Nuts,United States,Illinois,Danville,1,1,1,25.2,16.8
+Lot's O' Nuts,United States,Illinois,Highland Park,1,1,1,25.2,17.5
+Lot's O' Nuts,United States,New Jersey,Linden,1,1,1,25.2,16.8
+Lot's O' Nuts,United States,Texas,Missouri City,1,1,1,25.2,17.5
+Lot's O' Nuts,United States,Texas,Richardson,1,1,1,25.2,16.8
+Lot's O' Nuts,United States,Indiana,New Castle,1,1,1,25.2,16.8
+Lot's O' Nuts,United States,Illinois,Tinley Park,1,1,1,25.2,16.8
+Lot's O' Nuts,United States,Illinois,Oak Park,1,1,1,25.2,16.8
+Lot's O' Nuts,United States,Mississippi,Hattiesburg,2,2,1,24.98,17.48
+Lot's O' Nuts,United States,Texas,San Angelo,2,2,1,24.98,17.48
+Lot's O' Nuts,United States,Indiana,Elkhart,2,2,1,24.98,17.48
+Lot's O' Nuts,United States,Michigan,Taylor,3,3,3,24.98,16.98
+Lot's O' Nuts,United States,Colorado,Longmont,2,2,2,24.87,17.47
+Lot's O' Nuts,United States,Florida,Hollywood,2,2,2,24.87,17.47
+Wicked Choccy's,United States,Florida,Orlando,3,2,2,24.75,16.130000000000003
+Lot's O' Nuts,United States,California,Thousand Oaks,2,2,2,24.65,17.45
+Wicked Choccy's,United States,New Mexico,Rio Rancho,2,2,1,24.25,15.79
+Wicked Choccy's,United States,Florida,Boynton Beach,3,3,2,24.25,15.79
+Wicked Choccy's,United States,Texas,Tyler,2,2,2,24.25,15.79
+Sugar Shack,United States,Pennsylvania,Philadelphia,3,3,3,24.23,14.43
+Wicked Choccy's,United States,New Jersey,Orange,3,3,3,23.75,15.45
+Wicked Choccy's,United States,Washington,Longview,2,2,2,23.75,15.450000000000001
+Wicked Choccy's,United States,Washington,Des Moines,3,2,2,22.75,14.77
+The Other Factory,United States,Rhode Island,Providence,1,1,1,22.75,1.75
+Wicked Choccy's,United States,Illinois,Bloomington,3,3,3,22.75,14.77
+The Other Factory,United States,California,San Diego,2,2,2,22.75,1.75
+Wicked Choccy's,United States,California,Lodi,1,1,1,22.75,14.77
+Wicked Choccy's,United States,Wisconsin,Eau Claire,2,2,2,22.75,14.77
+Wicked Choccy's,United States,Georgia,Sandy Springs,2,2,2,22.75,14.77
+The Other Factory,United States,New Hampshire,Concord,1,1,1,22.75,1.75
+Wicked Choccy's,United States,Idaho,Caldwell,2,1,1,22.75,14.77
+Wicked Choccy's,United States,Illinois,Palatine,1,1,1,22.75,14.77
+The Other Factory,United States,Georgia,Columbus,1,1,1,22.75,1.75
+Wicked Choccy's,United States,Missouri,Saint Louis,1,1,1,22.75,14.77
+Wicked Choccy's,United States,Nevada,Henderson,1,1,1,22.5,14.7
+Wicked Choccy's,United States,Colorado,Englewood,2,1,1,22.5,14.7
+Wicked Choccy's,Canada,Alberta,Edmonton,2,2,1,22.5,14.700000000000001
+Wicked Choccy's,United States,Washington,Olympia,2,2,2,22.5,14.7
+Wicked Choccy's,United States,Arkansas,Hot Springs,1,1,1,22.5,14.7
+The Other Factory,United States,Arizona,Scottsdale,1,1,1,22.5,17.5
+Wicked Choccy's,United States,Massachusetts,Beverly,1,1,1,22.5,14.7
+Wicked Choccy's,United States,Texas,Irving,2,2,2,22.5,14.700000000000001
+Wicked Choccy's,United States,Massachusetts,Malden,2,2,2,22.5,14.700000000000001
+Wicked Choccy's,United States,New York,Rome,2,2,2,22.5,14.7
+Wicked Choccy's,United States,Texas,Odessa,1,1,1,22.5,14.7
+Wicked Choccy's,United States,Washington,Renton,2,2,1,22.0,14.36
+Lot's O' Nuts,United States,California,Hesperia,1,1,1,21.6,15.0
+Lot's O' Nuts,United States,Minnesota,Woodbury,2,2,2,21.6,14.4
+Lot's O' Nuts,United States,Florida,Port Saint Lucie,2,2,2,21.6,15.0
+Lot's O' Nuts,United States,California,San Mateo,1,1,1,21.6,15.0
+Lot's O' Nuts,United States,Utah,Murray,2,2,2,21.6,14.9
+Lot's O' Nuts,United States,Iowa,Burlington,2,2,2,21.6,14.5
+Lot's O' Nuts,United States,Iowa,Urbandale,1,1,1,21.6,14.4
+Lot's O' Nuts,United States,Texas,Frisco,1,1,1,21.6,15.0
+Lot's O' Nuts,United States,Oregon,Medford,3,3,3,21.6,14.6
+Lot's O' Nuts,United States,Maryland,Hagerstown,1,1,1,21.6,15.0
+Lot's O' Nuts,United States,Indiana,Noblesville,2,1,1,21.6,15.0
+Lot's O' Nuts,United States,New Hampshire,Nashua,1,1,1,21.6,14.4
+Wicked Choccy's,United States,Pennsylvania,Reading,2,2,2,21.5,14.02
+Wicked Choccy's,United States,Iowa,Urbandale,2,2,2,21.5,14.02
+Wicked Choccy's,United States,Virginia,Harrisonburg,3,3,3,21.5,14.02
+Lot's O' Nuts,United States,Washington,Redmond,2,2,1,21.490000000000002,14.99
+Lot's O' Nuts,United States,California,El Cajon,2,2,2,21.380000000000003,14.98
+Lot's O' Nuts,United States,Colorado,Arvada,3,2,1,21.380000000000003,14.98
+Lot's O' Nuts,United States,Texas,Cedar Hill,2,2,2,21.270000000000003,14.969999999999999
+Lot's O' Nuts,United States,Maine,Lewiston,3,2,1,21.16,14.96
+Lot's O' Nuts,United States,Texas,Texas City,2,2,2,21.16,14.760000000000002
+Wicked Choccy's,United States,Utah,Provo,2,2,1,21.0,13.68
+Wicked Choccy's,United States,New Jersey,Bridgeton,2,2,1,21.0,13.68
+Wicked Choccy's,United States,Florida,Coral Springs,3,3,2,21.0,13.68
+Lot's O' Nuts,United States,Arkansas,Texarkana,1,1,1,20.94,14.94
+Lot's O' Nuts,United States,Texas,Deer Park,1,1,1,20.94,14.94
+Lot's O' Nuts,United States,South Carolina,Mount Pleasant,1,1,1,20.94,14.94
+Lot's O' Nuts,United States,Illinois,Arlington Heights,1,1,1,20.94,14.94
+Lot's O' Nuts,United States,Georgia,East Point,2,1,1,20.94,14.94
+Lot's O' Nuts,United States,Alabama,Huntsville,2,2,2,20.94,14.940000000000001
+Wicked Choccy's,United States,Florida,Boca Raton,2,2,1,20.5,13.34
+Secret Factory,United States,Massachusetts,Franklin,1,1,1,20.0,10.0
+Wicked Choccy's,United States,California,Thousand Oaks,2,2,2,20.0,13.0
+Wicked Choccy's,United States,Rhode Island,Warwick,2,2,2,19.5,12.66
+The Other Factory,United States,Colorado,Denver,2,2,2,19.5,1.5
+Wicked Choccy's,United States,Texas,San Angelo,2,2,2,19.5,12.66
+The Other Factory,United States,Indiana,Richmond,1,1,1,19.5,1.5
+Wicked Choccy's,United States,New York,Freeport,2,2,2,19.5,12.66
+Wicked Choccy's,United States,North Carolina,Cary,2,2,2,19.5,12.66
+Wicked Choccy's,United States,Ohio,Parma,1,1,1,19.5,12.66
+Wicked Choccy's,United States,Illinois,Wheeling,2,2,2,19.5,12.66
+Wicked Choccy's,United States,California,Redwood City,1,1,1,19.5,12.66
+Wicked Choccy's,United States,New Jersey,Bayonne,2,1,1,19.5,12.66
+Wicked Choccy's,United States,South Dakota,Sioux Falls,1,1,1,18.75,12.25
+Wicked Choccy's,United States,Texas,Beaumont,2,2,2,18.75,12.25
+Wicked Choccy's,United States,California,Huntington Beach,1,1,1,18.75,12.25
+Wicked Choccy's,United States,California,Laguna Niguel,1,1,1,18.75,12.25
+Wicked Choccy's,United States,Tennessee,Lebanon,1,1,1,18.75,12.25
+Wicked Choccy's,United States,California,Vallejo,1,1,1,18.75,12.25
+Wicked Choccy's,United States,Minnesota,Woodbury,1,1,1,18.75,12.25
+Wicked Choccy's,United States,California,Torrance,1,1,1,18.75,12.25
+Wicked Choccy's,United States,Texas,Richardson,1,1,1,18.75,12.25
+Wicked Choccy's,United States,California,Dublin,1,1,1,18.75,12.25
+Wicked Choccy's,United States,Illinois,Woodstock,1,1,1,18.75,12.25
+Wicked Choccy's,United States,Texas,Coppell,1,1,1,18.75,12.25
+Wicked Choccy's,United States,Illinois,Orland Park,1,1,1,18.75,12.25
+Wicked Choccy's,United States,Montana,Helena,1,1,1,18.75,12.25
+Wicked Choccy's,United States,Arkansas,Texarkana,1,1,1,18.75,12.25
+Wicked Choccy's,United States,California,Ontario,1,1,1,18.75,12.25
+Wicked Choccy's,United States,Kansas,Garden City,3,3,3,18.25,11.91
+Wicked Choccy's,United States,Oregon,Redmond,2,2,1,18.25,11.91
+Lot's O' Nuts,United States,California,Lake Elsinore,1,1,1,18.0,12.5
+Lot's O' Nuts,United States,Indiana,Greenwood,1,1,1,18.0,12.0
+Lot's O' Nuts,United States,Illinois,Champaign,1,1,1,18.0,12.0
+Lot's O' Nuts,United States,California,Manteca,2,1,1,18.0,12.5
+Lot's O' Nuts,United States,Arizona,Chandler,2,2,2,18.0,12.5
+Lot's O' Nuts,Canada,Manitoba,Winnipeg,2,2,1,18.0,12.0
+Lot's O' Nuts,United States,Montana,Bozeman,2,2,1,18.0,12.3
+Lot's O' Nuts,United States,Connecticut,Norwich,2,2,2,18.0,12.2
+Lot's O' Nuts,United States,Oklahoma,Norman,1,1,1,18.0,12.0
+Lot's O' Nuts,United States,Colorado,Greeley,2,2,1,18.0,12.2
+Lot's O' Nuts,United States,Washington,Bellingham,1,1,1,18.0,12.5
+Lot's O' Nuts,United States,Wisconsin,Waukesha,1,1,1,18.0,12.5
+Lot's O' Nuts,United States,Colorado,Loveland,2,2,2,18.0,12.5
+Lot's O' Nuts,United States,New Jersey,East Orange,1,1,1,18.0,12.0
+Lot's O' Nuts,United States,Ohio,Hamilton,1,1,1,18.0,12.5
+Lot's O' Nuts,United States,Kentucky,Owensboro,2,2,2,17.78,12.48
+Lot's O' Nuts,United States,New Mexico,Las Cruces,2,2,2,17.78,12.48
+Lot's O' Nuts,United States,Minnesota,Maple Grove,2,2,2,17.78,12.48
+Wicked Choccy's,United States,Texas,Bryan,2,2,1,17.75,11.57
+Wicked Choccy's,United States,Missouri,Gladstone,2,2,1,17.75,11.57
+Lot's O' Nuts,United States,California,Yucaipa,1,1,1,17.45,12.45
+Lot's O' Nuts,United States,Arkansas,Pine Bluff,1,1,1,17.45,12.45
+Wicked Choccy's,United States,Texas,Waco,2,2,1,17.25,11.23
+Wicked Choccy's,United States,Massachusetts,New Bedford,2,2,2,17.25,11.23
+Wicked Choccy's,United States,Michigan,Dearborn Heights,2,2,2,17.25,11.23
+Wicked Choccy's,United States,Kentucky,Bowling Green,2,2,2,16.75,10.89
+Wicked Choccy's,United States,District of Columbia,Washington,2,2,2,16.25,10.55
+The Other Factory,United States,Florida,Palm Coast,1,1,1,16.25,1.25
+The Other Factory,United States,Kentucky,Henderson,1,1,1,16.25,1.25
+The Other Factory,United States,Georgia,Smyrna,1,1,1,16.25,1.25
+The Other Factory,United States,Texas,Dallas,2,2,2,16.25,1.25
+Wicked Choccy's,United States,Florida,Port Saint Lucie,1,1,1,16.25,10.55
+The Other Factory,United States,Arizona,Phoenix,1,1,1,16.25,1.25
+Wicked Choccy's,United States,California,Davis,1,1,1,16.25,10.55
+Wicked Choccy's,United States,Texas,Round Rock,2,2,2,16.25,10.55
+Wicked Choccy's,United States,Connecticut,Milford,1,1,1,16.25,10.55
+The Other Factory,United States,Nevada,Henderson,1,1,1,16.25,1.25
+The Other Factory,United States,California,Sunnyvale,1,1,1,16.25,1.25
+Wicked Choccy's,United States,California,Pico Rivera,1,1,1,16.25,10.55
+The Other Factory,United States,Oregon,Salem,1,1,1,16.25,1.25
+Wicked Choccy's,United States,Kentucky,Murray,1,1,1,16.25,10.55
+Sugar Shack,United States,Michigan,Jackson,2,2,2,15.75,8.85
+Wicked Choccy's,United States,Kansas,Olathe,2,1,1,15.0,9.8
+Wicked Choccy's,United States,Missouri,Kirkwood,1,1,1,15.0,9.8
+Secret Factory,United States,Florida,Miramar,2,1,1,15.0,7.800000000000001
+Wicked Choccy's,United States,North Carolina,Wilson,2,1,1,15.0,9.8
+Wicked Choccy's,United States,Indiana,Bloomington,1,1,1,15.0,9.8
+Wicked Choccy's,United States,Arizona,Yuma,1,1,1,15.0,9.8
+Wicked Choccy's,United States,South Dakota,Rapid City,2,1,1,15.0,9.8
+Wicked Choccy's,United States,California,Lakewood,2,2,2,15.0,9.8
+Lot's O' Nuts,United States,Idaho,Caldwell,1,1,1,14.4,10.0
+Lot's O' Nuts,United States,California,La Quinta,1,1,1,14.4,10.0
+Lot's O' Nuts,United States,Idaho,Twin Falls,1,1,1,14.4,10.0
+Lot's O' Nuts,United States,Illinois,Normal,1,1,1,14.4,10.0
+Lot's O' Nuts,United States,Florida,West Palm Beach,1,1,1,14.4,9.6
+Lot's O' Nuts,United States,Michigan,Rochester Hills,1,1,1,14.4,9.6
+Lot's O' Nuts,United States,Rhode Island,Warwick,1,1,1,14.4,9.6
+Lot's O' Nuts,United States,Texas,La Porte,1,1,1,14.4,9.6
+Lot's O' Nuts,Canada,Quebec,Quebec City,4,4,2,14.4,10.0
+Lot's O' Nuts,United States,North Carolina,Hickory,1,1,1,14.4,10.0
+Lot's O' Nuts,United States,Florida,Deltona,1,1,1,14.4,9.6
+Lot's O' Nuts,United States,Minnesota,Cottage Grove,1,1,1,14.4,9.6
+Lot's O' Nuts,United States,Washington,Vancouver,1,1,1,14.4,10.0
+Lot's O' Nuts,United States,California,Whittier,1,1,1,14.4,9.6
+Lot's O' Nuts,United States,Virginia,Charlottesville,1,1,1,14.4,10.0
+Lot's O' Nuts,United States,Louisiana,Kenner,2,2,1,14.18,9.780000000000001
+Lot's O' Nuts,United States,New Jersey,Perth Amboy,2,2,2,14.18,9.98
+Wicked Choccy's,United States,California,Lancaster,2,2,2,14.0,9.120000000000001
+Wicked Choccy's,United States,Connecticut,Waterbury,2,2,2,14.0,9.120000000000001
+Wicked Choccy's,United States,Tennessee,Chattanooga,2,2,1,14.0,9.120000000000001
+Lot's O' Nuts,United States,Utah,Draper,1,1,1,13.96,9.96
+Lot's O' Nuts,United States,Wyoming,Cheyenne,1,1,1,13.96,9.96
+Lot's O' Nuts,United States,Illinois,Evanston,2,2,2,13.96,9.96
+Secret Factory,United States,Michigan,Jackson,3,3,3,13.75,7.15
+Secret Factory,United States,Tennessee,Jackson,1,1,1,13.75,7.15
+Wicked Choccy's,United States,Florida,Homestead,2,2,2,13.5,8.780000000000001
+Wicked Choccy's,United States,Iowa,Waterloo,1,1,1,13.0,8.44
+Wicked Choccy's,United States,Oklahoma,Norman,1,1,1,13.0,8.44
+Wicked Choccy's,United States,Minnesota,Coon Rapids,1,1,1,13.0,8.44
+Wicked Choccy's,United States,Colorado,Arvada,1,1,1,13.0,8.44
+Wicked Choccy's,United States,New Mexico,Las Cruces,1,1,1,13.0,8.44
+The Other Factory,United States,Virginia,Newport News,1,1,1,13.0,1.0
+The Other Factory,United States,Massachusetts,Lowell,1,1,1,13.0,1.0
+Wicked Choccy's,United States,Missouri,Saint Peters,1,1,1,13.0,8.44
+Wicked Choccy's,United States,Iowa,Marion,2,1,1,13.0,8.44
+Wicked Choccy's,United States,New Hampshire,Nashua,1,1,1,13.0,8.44
+Wicked Choccy's,United States,Michigan,Lincoln Park,1,1,1,13.0,8.44
+Wicked Choccy's,United States,Florida,Miramar,1,1,1,13.0,8.44
+The Other Factory,United States,New Hampshire,Dover,1,1,1,13.0,1.0
+The Other Factory,United States,California,Woodland,1,1,1,13.0,1.0
+Wicked Choccy's,United States,Wisconsin,Green Bay,2,2,2,13.0,8.44
+Wicked Choccy's,United States,Utah,Layton,1,1,1,13.0,8.44
+Wicked Choccy's,United States,Massachusetts,Revere,2,2,2,13.0,8.44
+Wicked Choccy's,United States,Washington,Redmond,1,1,1,13.0,8.44
+The Other Factory,United States,Florida,Hollywood,1,1,1,13.0,1.0
+Wicked Choccy's,United States,Oregon,Medford,1,1,1,13.0,8.44
+Secret Factory,United States,Florida,Saint Petersburg,1,1,1,12.5,6.5
+Secret Factory,United States,New Mexico,Albuquerque,2,2,2,12.5,6.5
+Sugar Shack,United States,Illinois,Chicago,2,2,2,12.0,6.3
+Wicked Choccy's,United States,California,Murrieta,1,1,1,11.25,7.35
+Wicked Choccy's,United States,Wisconsin,Wausau,1,1,1,11.25,7.35
+Wicked Choccy's,United States,Pennsylvania,Lancaster,2,2,2,11.25,7.3500000000000005
+Wicked Choccy's,United States,Minnesota,Roseville,1,1,1,11.25,7.35
+Wicked Choccy's,United States,California,Manteca,1,1,1,11.25,7.35
+Wicked Choccy's,United States,Illinois,Elmhurst,1,1,1,11.25,7.35
+Wicked Choccy's,United States,South Carolina,North Charleston,1,1,1,11.25,7.35
+Wicked Choccy's,United States,California,San Gabriel,1,1,1,11.25,7.35
+Wicked Choccy's,United States,Massachusetts,Andover,1,1,1,11.25,7.35
+Wicked Choccy's,United States,Iowa,Burlington,1,1,1,11.25,7.35
+Secret Factory,United States,Ohio,Cincinnati,2,2,2,11.25,5.8500000000000005
+Wicked Choccy's,United States,Michigan,Dearborn,1,1,1,11.25,7.35
+Wicked Choccy's,United States,Colorado,Longmont,1,1,1,11.25,7.35
+Wicked Choccy's,United States,Florida,North Miami,1,1,1,11.25,7.35
+Wicked Choccy's,United States,Indiana,Noblesville,1,1,1,11.25,7.35
+Wicked Choccy's,United States,Indiana,Mishawaka,1,1,1,11.25,7.35
+Wicked Choccy's,United States,Connecticut,Shelton,1,1,1,11.25,7.35
+Secret Factory,United States,Virginia,Springfield,3,3,3,11.25,5.85
+Sugar Shack,United States,Arizona,Peoria,1,1,1,11.25,6.75
+Wicked Choccy's,United States,California,Encinitas,1,1,1,11.25,7.35
+Secret Factory,United States,Ohio,Marion,1,1,1,11.25,5.85
+Wicked Choccy's,United States,Oregon,Eugene,1,1,1,11.25,7.35
+Wicked Choccy's,United States,New York,Niagara Falls,1,1,1,11.25,7.35
+Lot's O' Nuts,United States,Illinois,Wheeling,1,1,1,10.8,7.2
+Lot's O' Nuts,United States,Massachusetts,Marlborough,1,1,1,10.8,7.2
+Lot's O' Nuts,United States,California,Morgan Hill,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,New York,Niagara Falls,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,California,Chula Vista,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,Florida,Pensacola,1,1,1,10.8,7.2
+Lot's O' Nuts,United States,California,Coachella,2,2,1,10.8,7.3
+Lot's O' Nuts,United States,California,Citrus Heights,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,Maryland,Laurel,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,Illinois,Buffalo Grove,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,Illinois,Glenview,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,Kentucky,Murray,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,Florida,Coral Gables,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,Minnesota,Coon Rapids,1,1,1,10.8,7.2
+Lot's O' Nuts,United States,Michigan,Roseville,2,2,2,10.8,7.199999999999999
+Lot's O' Nuts,United States,Michigan,Oak Park,1,1,1,10.8,7.2
+Lot's O' Nuts,United States,South Dakota,Aberdeen,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,Wisconsin,Sheboygan,1,1,1,10.8,7.2
+Lot's O' Nuts,United States,Tennessee,Bristol,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,New Mexico,Clovis,1,1,1,10.8,7.5
+Lot's O' Nuts,United States,New Jersey,Bayonne,1,1,1,10.8,7.2
+Lot's O' Nuts,United States,Missouri,Independence,1,1,1,10.8,7.5
+Wicked Choccy's,United States,Oklahoma,Broken Arrow,2,2,2,10.75,7.01
+Wicked Choccy's,United States,Wisconsin,Sheboygan,2,2,1,10.75,7.01
+Lot's O' Nuts,United States,New Jersey,New Brunswick,2,2,1,10.690000000000001,7.49
+Lot's O' Nuts,United States,Arizona,Bullhead City,2,2,1,10.690000000000001,7.29
+Lot's O' Nuts,United States,Kansas,Garden City,2,2,1,10.690000000000001,7.49
+Sugar Shack,United States,Ohio,Cleveland,1,1,1,10.5,4.9
+Lot's O' Nuts,United States,Iowa,Cedar Rapids,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,New Jersey,Westfield,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Missouri,Kirkwood,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,North Carolina,Chapel Hill,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Louisiana,Lake Charles,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Minnesota,Apple Valley,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Massachusetts,Malden,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Florida,Margate,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Texas,Allen,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Ohio,Mason,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Florida,North Miami,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Wisconsin,West Allis,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Colorado,Commerce City,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Washington,Marysville,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,Washington,Longview,1,1,1,10.47,7.47
+Lot's O' Nuts,United States,California,Antioch,1,1,1,10.47,7.47
+Secret Factory,United States,Alabama,Mobile,1,1,1,10.0,5.2
+Secret Factory,United States,North Carolina,Fayetteville,1,1,1,10.0,5.2
+Sugar Shack,United States,Florida,Hialeah,1,1,1,9.95,6.2
+Wicked Choccy's,United States,New Jersey,Hackensack,1,1,1,9.75,6.33
+Wicked Choccy's,United States,North Carolina,Goldsboro,1,1,1,9.75,6.33
+Wicked Choccy's,United States,Massachusetts,Marlborough,1,1,1,9.75,6.33
+The Other Factory,United States,Oregon,Springfield,1,1,1,9.75,0.75
+The Other Factory,United States,Ohio,Toledo,1,1,1,9.75,0.75
+The Other Factory,United States,Tennessee,Bristol,1,1,1,9.75,0.75
+Wicked Choccy's,United States,Texas,Pearland,1,1,1,9.75,6.33
+Wicked Choccy's,United States,Nebraska,Norfolk,1,1,1,9.75,6.33
+Wicked Choccy's,United States,Missouri,Independence,1,1,1,9.75,6.33
+The Other Factory,United States,Ohio,Springfield,1,1,1,9.75,0.75
+Wicked Choccy's,United States,California,Camarillo,1,1,1,9.75,6.33
+Wicked Choccy's,United States,California,Redding,1,1,1,9.75,6.33
+The Other Factory,United States,Texas,San Marcos,1,1,1,9.75,0.75
+Wicked Choccy's,United States,Utah,West Jordan,1,1,1,9.75,6.33
+Wicked Choccy's,United States,Virginia,Charlottesville,1,1,1,9.75,6.33
+Wicked Choccy's,United States,California,Sunnyvale,1,1,1,9.75,6.33
+Wicked Choccy's,United States,California,Santa Maria,1,1,1,9.75,6.33
+Wicked Choccy's,United States,Idaho,Twin Falls,1,1,1,9.75,6.33
+Wicked Choccy's,United States,Georgia,Woodstock,1,1,1,9.75,6.33
+Wicked Choccy's,United States,South Carolina,Rock Hill,1,1,1,9.75,6.33
+Wicked Choccy's,United States,Oregon,Hillsboro,1,1,1,9.75,6.33
+Wicked Choccy's,United States,Ohio,Mentor,2,1,1,9.75,6.33
+Wicked Choccy's,United States,Maryland,Gaithersburg,1,1,1,9.75,6.33
+The Other Factory,United States,Massachusetts,Leominster,1,1,1,9.75,0.75
+The Other Factory,United States,Massachusetts,Franklin,1,1,1,9.75,0.75
+Wicked Choccy's,United States,Florida,Ormond Beach,1,1,1,9.75,6.33
+The Other Factory,United States,California,San Jose,1,1,1,9.75,0.75
+The Other Factory,United States,California,Oxnard,1,1,1,9.75,0.75
+The Other Factory,United States,California,Danville,1,1,1,9.75,0.75
+Wicked Choccy's,United States,Colorado,Fort Collins,1,1,1,9.75,6.33
+The Other Factory,United States,Louisiana,Bossier City,1,1,1,9.75,0.75
+The Other Factory,United States,Kentucky,Louisville,1,1,1,9.75,0.75
+Wicked Choccy's,United States,Florida,Coral Gables,1,1,1,9.75,6.33
+The Other Factory,United States,Florida,Lakeland,1,1,1,9.75,0.75
+The Other Factory,United States,Ohio,Cleveland,1,1,1,9.75,0.75
+The Other Factory,United States,North Carolina,Monroe,1,1,1,9.0,7.0
+Sugar Shack,United States,New York,Niagara Falls,1,1,1,9.0,4.2
+Secret Factory,United States,Michigan,Detroit,1,1,1,8.75,4.55
+Secret Factory,United States,Tennessee,Columbia,1,1,1,8.75,4.55
+Sugar Shack,United States,Ohio,Toledo,1,1,1,7.96,4.96
+Wicked Choccy's,United States,Montana,Billings,1,1,1,7.5,4.9
+Secret Factory,United States,Indiana,Noblesville,1,1,1,7.5,3.9
+Wicked Choccy's,United States,Maryland,Rockville,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Maryland,Laurel,1,1,1,7.5,4.9
+Wicked Choccy's,United States,North Carolina,Gastonia,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Michigan,Holland,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Michigan,Canton,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Arkansas,Springdale,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Idaho,Meridian,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Connecticut,Danbury,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Florida,Kissimmee,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Indiana,New Castle,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Michigan,Sterling Heights,1,1,1,7.5,4.9
+Wicked Choccy's,United States,California,Montebello,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Nebraska,Grand Island,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Minnesota,Cottage Grove,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Minnesota,Apple Valley,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Kansas,Wichita,1,1,1,7.5,4.9
+Secret Factory,United States,Vermont,Burlington,1,1,1,7.5,3.9
+Wicked Choccy's,United States,Ohio,Grove City,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Rhode Island,Woonsocket,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Ohio,Mason,1,1,1,7.5,4.9
+Wicked Choccy's,United States,Indiana,Portage,1,1,1,7.5,4.9
+Lot's O' Nuts,United States,Nevada,Henderson,1,1,1,7.2,4.8
+Lot's O' Nuts,United States,New Jersey,Atlantic City,1,1,1,7.2,5.0
+Lot's O' Nuts,United States,Oklahoma,Lawton,1,1,1,7.2,5.0
+Lot's O' Nuts,United States,Michigan,Mount Pleasant,1,1,1,7.2,5.0
+Lot's O' Nuts,United States,Michigan,Royal Oak,1,1,1,7.2,5.0
+Lot's O' Nuts,United States,Connecticut,Shelton,1,1,1,7.2,5.0
+Lot's O' Nuts,United States,Massachusetts,Holyoke,1,1,1,7.2,4.8
+Lot's O' Nuts,United States,Florida,Delray Beach,1,1,1,7.2,4.8
+Lot's O' Nuts,United States,South Carolina,North Charleston,1,1,1,7.2,5.0
+Lot's O' Nuts,United States,Texas,Keller,1,1,1,6.98,4.98
+Lot's O' Nuts,United States,Kansas,Manhattan,1,1,1,6.98,4.98
+Lot's O' Nuts,United States,California,Lodi,1,1,1,6.98,4.98
+Lot's O' Nuts,United States,Missouri,Jefferson City,1,1,1,6.98,4.98
+Lot's O' Nuts,United States,South Carolina,Summerville,1,1,1,6.98,4.98
+Lot's O' Nuts,United States,Arkansas,Conway,1,1,1,6.98,4.98
+Lot's O' Nuts,United States,Illinois,Bolingbrook,1,1,1,6.98,4.98
+Lot's O' Nuts,United States,Florida,Boca Raton,1,1,1,6.98,4.98
+Lot's O' Nuts,United States,Illinois,Romeoville,1,1,1,6.98,4.98
+Lot's O' Nuts,United States,Montana,Missoula,1,1,1,6.98,4.98
+The Other Factory,United States,Texas,El Paso,1,1,1,6.5,0.5
+Wicked Choccy's,United States,Texas,Abilene,1,1,1,6.5,4.22
+The Other Factory,United States,California,Rancho Cucamonga,1,1,1,6.5,0.5
+Wicked Choccy's,United States,Illinois,Saint Charles,1,1,1,6.5,4.22
+Wicked Choccy's,United States,Missouri,Saint Charles,1,1,1,6.5,4.22
+Wicked Choccy's,United States,Michigan,Royal Oak,1,1,1,6.5,4.22
+Wicked Choccy's,United States,Michigan,Oak Park,1,1,1,6.5,4.22
+Wicked Choccy's,United States,Arkansas,Pine Bluff,1,1,1,6.5,4.22
+The Other Factory,United States,Connecticut,Meriden,1,1,1,6.5,0.5
+Wicked Choccy's,United States,Wisconsin,West Allis,1,1,1,6.5,4.22
+The Other Factory,United States,South Carolina,Columbia,1,1,1,6.5,0.5
+Wicked Choccy's,United States,California,Woodland,1,1,1,6.5,4.22
+Wicked Choccy's,United States,California,San Luis Obispo,1,1,1,6.5,4.22
+The Other Factory,United States,Texas,Austin,1,1,1,6.5,0.5
+The Other Factory,United States,Tennessee,Nashville,1,1,1,6.5,0.5
+Wicked Choccy's,United States,Texas,La Porte,1,1,1,6.5,4.22
+Wicked Choccy's,United States,Texas,Edinburg,1,1,1,6.5,4.22
+Wicked Choccy's,United States,Texas,Baytown,1,1,1,6.5,4.22
+The Other Factory,United States,Missouri,Springfield,1,1,1,6.5,0.5
+Wicked Choccy's,United States,Illinois,Freeport,1,1,1,6.5,4.22
+Secret Factory,United States,South Carolina,Columbia,1,1,1,6.25,3.25
+Secret Factory,United States,Maryland,Columbia,2,2,2,6.25,3.25
+Secret Factory,United States,New Hampshire,Concord,1,1,1,6.25,3.25
+Secret Factory,United States,Louisiana,Lafayette,1,1,1,6.25,3.25
+Secret Factory,United States,Florida,Hollywood,1,1,1,6.25,3.25
+Secret Factory,United States,Kentucky,Richmond,1,1,1,6.25,3.25
+Secret Factory,United States,Indiana,Lawrence,1,1,1,6.25,3.25
+Secret Factory,United States,California,Apple Valley,1,1,1,6.25,3.25
+Sugar Shack,United States,Texas,Houston,1,1,1,6.0,2.8
+Sugar Shack,United States,Texas,Frisco,1,1,1,6.0,2.8
+Sugar Shack,United States,California,San Francisco,1,1,1,6.0,2.8
+Sugar Shack,United States,New Jersey,Westfield,1,1,1,5.97,3.72
+Secret Factory,United States,Wisconsin,Sheboygan,1,1,1,5.0,2.6
+Secret Factory,United States,Texas,Arlington,1,1,1,5.0,2.6
+Secret Factory,United States,North Carolina,Burlington,1,1,1,5.0,2.6
+Secret Factory,United States,Louisiana,Monroe,1,1,1,5.0,2.6
+Secret Factory,United States,Minnesota,Lakeville,1,1,1,5.0,2.6
+Sugar Shack,United States,Rhode Island,Providence,1,1,1,4.5,2.1
+Sugar Shack,United States,Delaware,Newark,1,1,1,4.5,2.1
+Sugar Shack,United States,Connecticut,Waterbury,1,1,1,3.98,2.48
+Wicked Choccy's,United States,Alabama,Auburn,1,1,1,3.75,2.45
+Wicked Choccy's,United States,Colorado,Loveland,1,1,1,3.75,2.45
+Secret Factory,United States,Illinois,Saint Charles,1,1,1,3.75,1.95
+Wicked Choccy's,United States,North Carolina,Hickory,1,1,1,3.75,2.45
+Secret Factory,United States,California,Santa Barbara,1,1,1,3.75,1.95
+Wicked Choccy's,United States,New Mexico,Farmington,1,1,1,3.75,2.45
+Wicked Choccy's,United States,Nevada,Reno,1,1,1,3.75,2.45
+Wicked Choccy's,United States,Texas,Texas City,1,1,1,3.75,2.45
+Secret Factory,United States,New York,Long Beach,1,1,1,3.75,1.95
+Wicked Choccy's,United States,Ohio,Elyria,1,1,1,3.75,2.45
+Secret Factory,United States,New Jersey,Paterson,1,1,1,3.75,1.95
+Secret Factory,United States,North Carolina,Greensboro,1,1,1,3.75,1.95
+Wicked Choccy's,United States,New York,Lindenhurst,1,1,1,3.75,2.45
+Secret Factory,United States,Colorado,Louisville,1,1,1,3.75,1.95
+Secret Factory,United States,Indiana,Columbus,1,1,1,3.75,1.95
+Secret Factory,United States,California,Costa Mesa,1,1,1,3.75,1.95
+Secret Factory,United States,Arkansas,Little Rock,1,1,1,3.75,1.95
+Secret Factory,United States,Indiana,Greenwood,1,1,1,3.75,1.95
+Wicked Choccy's,United States,Georgia,East Point,1,1,1,3.75,2.45
+Secret Factory,United States,Washington,Vancouver,1,1,1,3.75,1.95
+Secret Factory,United States,Texas,El Paso,1,1,1,3.75,1.95
+Lot's O' Nuts,United States,Alabama,Florence,1,1,1,3.6,2.4
+Lot's O' Nuts,United States,Florida,Daytona Beach,1,1,1,3.6,2.5
+Lot's O' Nuts,United States,Iowa,Iowa City,1,1,1,3.6,2.5
+Lot's O' Nuts,United States,Wisconsin,La Crosse,1,1,1,3.6,2.5
+Lot's O' Nuts,United States,California,Modesto,1,1,1,3.6,2.5
+Lot's O' Nuts,United States,Washington,Everett,1,1,1,3.6,2.4
+Lot's O' Nuts,United States,Oklahoma,Muskogee,1,1,1,3.6,2.4
+Lot's O' Nuts,United States,Idaho,Lewiston,1,1,1,3.6,2.4
+Lot's O' Nuts,United States,Florida,Port Orange,1,1,1,3.6,2.5
+Lot's O' Nuts,United States,Colorado,Littleton,1,1,1,3.6,2.5
+Lot's O' Nuts,United States,Florida,Homestead,1,1,1,3.6,2.5
+Lot's O' Nuts,United States,Florida,Jupiter,1,1,1,3.6,2.4
+Lot's O' Nuts,United States,Washington,Auburn,1,1,1,3.49,2.49
+Lot's O' Nuts,United States,California,Woodland,1,1,1,3.49,2.49
+The Other Factory,United States,California,Moreno Valley,1,1,1,3.25,0.25
+The Other Factory,United States,Connecticut,Bristol,1,1,1,3.25,0.25
+The Other Factory,United States,Maryland,Clinton,1,1,1,3.25,0.25
+Wicked Choccy's,United States,Michigan,Saginaw,1,1,1,3.25,2.11
+Wicked Choccy's,United States,Texas,Mesquite,1,1,1,3.25,2.11
+Wicked Choccy's,United States,California,Temecula,1,1,1,3.25,2.11
+Wicked Choccy's,United States,Texas,Garland,1,1,1,3.25,2.11
+Sugar Shack,United States,Texas,Plano,1,1,1,3.0,1.4
+Secret Factory,United States,Maryland,Gaithersburg,1,1,1,2.5,1.3
+Secret Factory,United States,Georgia,Atlanta,1,1,1,2.5,1.3
+Secret Factory,United States,Florida,Melbourne,1,1,1,2.5,1.3
+Secret Factory,United States,Connecticut,Milford,1,1,1,2.5,1.3
+Secret Factory,United States,Florida,Jacksonville,1,1,1,2.5,1.3
+Secret Factory,United States,California,San Diego,1,1,1,2.5,1.3
+Secret Factory,United States,Colorado,Loveland,1,1,1,2.5,1.3
+Secret Factory,United States,Nevada,North Las Vegas,1,1,1,2.5,1.3
+Secret Factory,United States,Nebraska,Omaha,1,1,1,2.5,1.3
+Secret Factory,United States,Texas,Mcallen,1,1,1,2.5,1.3
+Secret Factory,United States,Ohio,Mason,1,1,1,2.5,1.3
+Secret Factory,United States,Virginia,Arlington,1,1,1,2.5,1.3
+Secret Factory,United States,Pennsylvania,Chester,1,1,1,2.5,1.3
+Secret Factory,United States,Texas,Austin,1,1,1,2.5,1.3
+Secret Factory,United States,New Jersey,Westfield,1,1,1,2.5,1.3
+Sugar Shack,United States,Michigan,Midland,1,1,1,1.99,1.24
+Sugar Shack,United States,Washington,Seattle,1,1,1,1.99,1.24
+Sugar Shack,United States,Tennessee,Chattanooga,1,1,1,1.5,0.6
+Secret Factory,United States,Texas,Dallas,1,1,1,1.25,0.65
+Secret Factory,United States,North Carolina,Jacksonville,1,1,1,1.25,0.65

@@ -1,0 +1,229 @@
+{
+  "project": "Nassau Logistics Intelligence",
+  "source_file": "data\\raw\\NCD_demo_source.tsv",
+  "source_delimiter": "tab",
+  "date_format": "%d-%m-%Y",
+  "rows": 10194,
+  "columns": 18,
+  "column_names": [
+    "Row ID",
+    "Order ID",
+    "Order Date",
+    "Ship Date",
+    "Ship Mode",
+    "Customer ID",
+    "Country/Region",
+    "City",
+    "State/Province",
+    "Postal Code",
+    "Division",
+    "Region",
+    "Product ID",
+    "Product Name",
+    "Sales",
+    "Units",
+    "Gross Profit",
+    "Cost"
+  ],
+  "missing_values_by_column": {
+    "Row ID": 0,
+    "Order ID": 0,
+    "Order Date": 0,
+    "Ship Date": 0,
+    "Ship Mode": 0,
+    "Customer ID": 0,
+    "Country/Region": 0,
+    "City": 0,
+    "State/Province": 0,
+    "Postal Code": 0,
+    "Division": 0,
+    "Region": 0,
+    "Product ID": 0,
+    "Product Name": 0,
+    "Sales": 0,
+    "Units": 0,
+    "Gross Profit": 0,
+    "Cost": 0
+  },
+  "exact_duplicate_rows": 0,
+  "row_id_unique": true,
+  "unique_order_ids": 8549,
+  "unique_customers": 5044,
+  "unique_products": 15,
+  "unique_geographies_state_province": 59,
+  "order_date_parse_failures": 0,
+  "ship_date_parse_failures": 0,
+  "order_date_min": "2024-01-02",
+  "order_date_max": "2025-12-31",
+  "ship_date_min": "2026-06-30",
+  "ship_date_max": "2030-06-28",
+  "shipping_lead_time_days": {
+    "count": 10194,
+    "mean": 1320.84,
+    "median": 1274.0,
+    "std": 262.44,
+    "min": 904,
+    "max": 1642,
+    "negative_records": 0,
+    "zero_day_records": 0,
+    "over_90_day_records": 10194,
+    "percentiles": {
+      "0.1": 908.0,
+      "0.25": 1271.0,
+      "0.5": 1274.0,
+      "0.75": 1638.0,
+      "0.9": 1640.0,
+      "0.95": 1641.0,
+      "0.99": 1642.0
+    }
+  },
+  "date_anomaly_investigation": {
+    "anomaly_detected": true,
+    "raw_source_dates_preserved": true,
+    "automatic_date_correction_applied": false,
+    "lead_time_clusters": {
+      "904-912_days": 2049,
+      "1269-1277_days": 4764,
+      "1634-1642_days": 3379,
+      "other_values": 2
+    },
+    "order_year_vs_ship_year": {
+      "2024": {
+        "2026": 711,
+        "2027": 2089,
+        "2028": 1381
+      },
+      "2025": {
+        "2028": 986,
+        "2029": 2899,
+        "2030": 2128
+      }
+    },
+    "year_difference_counts": {
+      "2": 711,
+      "3": 3075,
+      "4": 4280,
+      "5": 2128
+    },
+    "ship_mode_wise_lead_time": {
+      "First Class": {
+        "count": 1548,
+        "mean": 1338.28,
+        "median": 1272.0,
+        "min": 905,
+        "max": 1638
+      },
+      "Same Day": {
+        "count": 547,
+        "mean": 1333.44,
+        "median": 1269.0,
+        "min": 904,
+        "max": 1636
+      },
+      "Second Class": {
+        "count": 1979,
+        "mean": 1323.85,
+        "median": 1273.0,
+        "min": 906,
+        "max": 1640
+      },
+      "Standard Class": {
+        "count": 6120,
+        "mean": 1314.33,
+        "median": 1274.0,
+        "min": 908,
+        "max": 1642
+      }
+    },
+    "country_wise_lead_time": {
+      "Canada": {
+        "count": 200,
+        "mean": 1289.89,
+        "median": 1273.5,
+        "min": 904,
+        "max": 1642
+      },
+      "United States": {
+        "count": 9994,
+        "mean": 1321.46,
+        "median": 1274.0,
+        "min": 904,
+        "max": 1642
+      }
+    },
+    "order_ship_date_correlation": 0.8744,
+    "interpretation": "CRITICAL: All valid records have shipping lead times above 90 days. Three distinct lead-time clusters were identified. The raw source contains the same date values. The underlying date semantics remain unverified. Do not interpret these values as actual delivery durations or use them for shipping efficiency, delay, or ship-mode performance conclusions."
+  },
+  "financial_reconciliation_sales_equals_cost_plus_gross_profit": true,
+  "ship_mode_counts": {
+    "Standard Class": 6120,
+    "Second Class": 1979,
+    "First Class": 1548,
+    "Same Day": 547
+  },
+  "country_region_counts": {
+    "United States": 9994,
+    "Canada": 200
+  },
+  "state_province_values": [
+    "Alabama",
+    "Alberta",
+    "Arizona",
+    "Arkansas",
+    "British Columbia",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Manitoba",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Brunswick",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "Newfoundland and Labrador",
+    "North Carolina",
+    "North Dakota",
+    "Nova Scotia",
+    "Ohio",
+    "Oklahoma",
+    "Ontario",
+    "Oregon",
+    "Pennsylvania",
+    "Prince Edward Island",
+    "Quebec",
+    "Rhode Island",
+    "Saskatchewan",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+  ]
+}

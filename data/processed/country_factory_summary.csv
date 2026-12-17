@@ -1,0 +1,9 @@
+Country/Region,Factory,Total_Records,Unique_Orders,Unique_Customers,Total_Sales,Total_Gross_Profit,Total_Cost,Total_Units,Average_Shipping_Lead_Time,Gross_Profit_Margin_Percent
+Canada,Lot's O' Nuts,104,91,41,1404.79,969.39,435.40000000000003,393,1287.48,69.01
+Canada,Wicked Choccy's,92,65,36,1268.5,825.18,443.32,374,1293.3,65.05
+Canada,Secret Factory,4,4,2,280.0,140.0,140.0,14,1274.0,50.0
+United States,Lot's O' Nuts,5588,4669,3580,74935.36,51801.66,23133.7,21019,1321.86,69.13
+United States,Wicked Choccy's,4060,3380,2908,54084.25,35228.39,18855.86,15489,1321.71,65.14
+United States,Secret Factory,213,209,207,8307.5,4204.7,4102.8,870,1322.77,50.61
+United States,The Other Factory,100,98,98,1282.25,152.25,1130.0,388,1280.28,11.87
+United States,Sugar Shack,33,33,32,220.98,121.23,99.75,107,1340.03,54.86
