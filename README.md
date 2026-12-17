@@ -1,3 +1,4 @@
+
 # Nassau Logistics Intelligence
 
 **End-to-End Business Analytics, Factory Performance & Geographic Route Intelligence**
@@ -163,3 +164,7 @@ Financial totals are validated against the source dataset. Original date values 
 
 **Nassau Logistics Intelligence**  
 *Turning business data into actionable insights.*
+
+# nassau-logistics-intelligence
+End-to-end logistics and business performance analytics for Nassau Candy Distributor.
+
